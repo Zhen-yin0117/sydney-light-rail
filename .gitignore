@@ -1,0 +1,14 @@
+.DS_Store
+.env*
+__pycache__/
+*.pyc
+*.tmp
+.venv/
+node_modules/
+george/tts/
+george/ref*.txt
+george/adjust.json
+george/targets.json
+george/audit.html
+george/baseline.html
+george/site-private/

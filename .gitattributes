@@ -1,0 +1,5 @@
+*.wav binary
+*.osm linguist-vendored
+three.js linguist-vendored
+george/site/index.html linguist-generated
+*.json linguist-generated

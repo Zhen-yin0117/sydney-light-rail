@@ -1,0 +1,134 @@
+# Metres south, side, colours/font, panorama key or -, sign text
+-790.2 E pub - Metropolitan Hotel
+-761.2 E slim - ESTABLISHMENT
+-731.8 E dark - Mantra
+-679 E slim - AUSTRALIA SQUARE
+-666.8 W white - LORNA JANE
+-636.5 W blue - ANZ
+-630 E slim - ADINA GRAND
+-621.8 E yellow - CommBank
+-600 W dark - dyson
+-595.5 E pub - Skinners Family Hotel
+-583 W slim - Brookfield Place
+-563 W white - lululemon
+-546 W sand - UGG
+-539 W blue - DECATHLON
+-527.5 E pub - THE ROYAL GEORGE
+-518.6 E white - WILL & CO
+-511.9 W dark - NIKE
+-504.2 E olive ivy BAR TOTTI’S
+-500.3 W red - medibank
+-490.4 W lime west Kathmandu
+-484.5 E pink - muMu
+-471.7 E ochre - Jimmy’s Falafel
+-455.4 W black west nab
+-448 E slim - SONG FOR THE MUTE
+-444.9 W white - HSBC
+-442.4 E white - SUBTYPE
+-410.6 E luxe - Paspaley
+-382.1 W white - BURBERRY
+-367.4 E pub - SYDNEY GPO
+-356.2 W gold - Van Cleef & Arpels
+-346.2 W luxe - GEORG JENSEN
+-337.9 W sand - R.M.Williams
+-305.5 E gold - SWISS CONCEPT
+-276.4 W luxe - Max Mara
+-272.8 E script king Cartier
+-266.2 W sand - LOUIS VUITTON
+-240.5 W dark - rebel
+-211.8 E blue - Telstra
+-194.5 W black - McDonald’s
+-180.9 W yellow - Optus
+-175 E pub strand THE STRAND ARCADE
+-173.1 W red - vodafone
+-169.9 W dark - George’s Cameras
+-169 E chocolate strand Haigh’s Chocolates
+-141.3 W dark - OAKLEY
+-139 E luxe - Jurlique
+-132.8 W orange - Superdry
+-129.5 E white - HYPE DC
+-127.1 W gold - MICHAEL HILL
+-119 E white books MILLIGRAM
+-117.5 W green - St.George
+-110.4 E books books DYMOCKS
+-92.5 W red - HCF
+-82 E slim - MYER
+-67.9 W teal - MUSEUM OF ILLUSIONS
+-66.6 E black tech SAMSUNG
+-60.9 W pink - Priceline Pharmacy
+-53.3 W dark - sunglass hut
+-48 E westfield tech Westfield
+-47 W white - COTTON ON
+-39.4 W yellow - CommBank
+-6.8 E gold - GOWINGS
+10.4 E red - Kidstuff
+17.2 W slim north COUNTRY ROAD
+20.8 E black - platypus
+26 W navy north POLO RALPH LAUREN
+26.3 E white - MICK SIMMONS SPORT
+35.2 E blue - Downtown Souvenirs
+55.1 E red - Flight Centre
+69.3 E black bon BONIIK
+71.3 W luxe - COACH
+84.6 W gold - QUEEN VICTORIA BUILDING
+90 E navy - Hilton
+106.1 W luxe - JIMMY CHOO
+121.7 E olive - THE GROUNDS OF THE CITY
+137 E slim - THE GALERIES
+153.2 E black - Crumpler
+162.7 E red - NUTRITION WAREHOUSE
+167.9 E black - VANS
+170.1 W chocolate - Haigh’s Chocolates
+180.9 E white - Workshop Espresso
+188.9 E yellow - CHEMIST WAREHOUSE
+261 E green town Woolworths
+281.8 E white town Foot Locker
+290.8 E yellow - CommBank
+298.1 E black - WASTELAND
+308.2 E olive - Hustle Sandwich Coffee
+336.3 E blue - DECATHLON
+346.8 E sand - UGG
+386.9 W red kfc KFC
+398.8 W sand - machi machi
+410.3 W black - SOLE MATE
+418.9 E sand - BONO espresso + eatery
+427.7 W red - Uncle Tetsu’s
+435.8 E purple - Chatime
+467.5 W red albion HUNGRY JACK’S
+483.1 W ochre - KOKO
+500 E black - McDonald’s
+503 W pine albion STARBUCKS COFFEE
+508.6 W blue - Allied Mart
+520.4 E ochre koko KOKO AMUSEMENT
+521.4 W pub albion ALBION PLACE HOTEL
+532.2 W orange - North Indian Flavour
+538.1 W pink - yogurberry
+538.5 E sand - The Dough Collective
+544.7 E yellow - CHEMIST WAREHOUSE
+554.2 E teal - Brewtopia
+559.4 W orange - Sushi Hub
+565.2 E red - MINISO
+567.8 W yellow - Pepper Lunch
+571.6 E white - IPPONDO
+576.1 E red - The Momos Hub
+582.5 E pink film Hama Film
+582.9 E purple film KONO KARAOKE
+583 W pub - Three Wise Monkeys
+609.3 W gold - SIR JOHN YOUNG HOTEL
+622.4 E red - THE NORTH FACE
+626 W pub - Cheers Bar
+650 W navy - CITY OF SYDNEY RSL
+678.8 E black - nab
+715 E slim - WORLD SQUARE
+737 E pub - WORLD SQUARE PUB
+742.5 E red - HUNGRY JACK’S
+758.7 W dark - RABEN FOOTWEAR
+777.5 E red - One Stop Kebabz
+787.1 E blue - Currency XChange
+791.2 E teal - Blue Moon Cakes & Coffee
+801.2 W slim - Pensione Hotel
+821.5 E red - 杨国福麻辣烫
+825.4 E sand - ISSHO CAFE
+831.9 W porcelain chin CHARLIE CHANS BAR
+880.8 E white - HSBC
+908.8 W pub - HAYMARKET HOTEL

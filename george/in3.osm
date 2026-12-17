@@ -1,0 +1,4443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (2807539 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3388708291" visible="true" version="9" lat="-33.8951250" lon="151.2219584">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="3910190193" visible="true" version="11" lat="-33.8635722" lon="151.2074757">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852445" visible="true" version="2" lat="-33.8987240" lon="151.2225855"/>
+ <node id="6172852446" visible="true" version="2" lat="-33.8983852" lon="151.2225270"/>
+ <node id="6172852447" visible="true" version="4" lat="-33.8980189" lon="151.2224643"/>
+ <node id="6172852448" visible="true" version="2" lat="-33.8976797" lon="151.2224059"/>
+ <node id="6172852449" visible="true" version="5" lat="-33.8974539" lon="151.2223669">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="ref" v="SI04KEN"/>
+ </node>
+ <node id="6172852450" visible="true" version="5" lat="-33.8971077" lon="151.2223074">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="ref" v="SI02KEN"/>
+ </node>
+ <node id="6172852451" visible="true" version="2" lat="-33.8966006" lon="151.2222153"/>
+ <node id="6172852452" visible="true" version="2" lat="-33.8960665" lon="151.2221218"/>
+ <node id="6172852453" visible="true" version="2" lat="-33.8956998" lon="151.2220586"/>
+ <node id="6172852454" visible="true" version="8" lat="-33.8954491" lon="151.2220160">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="6172852455" visible="true" version="7" lat="-33.8953528" lon="151.2219989">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight" v="default"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852456" visible="true" version="6" lat="-33.8952742" lon="151.2219853">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight" v="default"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852457" visible="true" version="7" lat="-33.8951792" lon="151.2219693">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight" v="default"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852461" visible="true" version="8" lat="-33.8933703" lon="151.2216580">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Moore Park"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="operator" v="Transdev"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2021102"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="6172852462" visible="true" version="2" lat="-33.8929828" lon="151.2216391"/>
+ <node id="6172852463" visible="true" version="4" lat="-33.8929384" lon="151.2216312"/>
+ <node id="6172852464" visible="true" version="3" lat="-33.8928079" lon="151.2216018">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6172852465" visible="true" version="1" lat="-33.8923147" lon="151.2214910"/>
+ <node id="6172852466" visible="true" version="2" lat="-33.8919733" lon="151.2214142"/>
+ <node id="6172852468" visible="true" version="4" lat="-33.8914739" lon="151.2213012"/>
+ <node id="6172852469" visible="true" version="3" lat="-33.8992506" lon="151.2226760">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6172852470" visible="true" version="2" lat="-33.8993002" lon="151.2226801"/>
+ <node id="6172852471" visible="true" version="2" lat="-33.8993451" lon="151.2226814"/>
+ <node id="6172852473" visible="true" version="3" lat="-33.8995072" lon="151.2226654">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6172852475" visible="true" version="2" lat="-33.8998961" lon="151.2225292"/>
+ <node id="6172852476" visible="true" version="2" lat="-33.9000381" lon="151.2224937"/>
+ <node id="6172852477" visible="true" version="2" lat="-33.9001357" lon="151.2224851"/>
+ <node id="6172852478" visible="true" version="3" lat="-33.9001815" lon="151.2224849">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6172852479" visible="true" version="2" lat="-33.9003248" lon="151.2224998"/>
+ <node id="6172852480" visible="true" version="2" lat="-33.9008960" lon="151.2225967"/>
+ <node id="6172852481" visible="true" version="2" lat="-33.9013425" lon="151.2226726"/>
+ <node id="6172852482" visible="true" version="7" lat="-33.9014739" lon="151.2226955">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852483" visible="true" version="6" lat="-33.9015823" lon="151.2227152">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852484" visible="true" version="7" lat="-33.9017690" lon="151.2227584">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6172852485" visible="true" version="2" lat="-33.9018219" lon="151.2227732"/>
+ <node id="6172852486" visible="true" version="2" lat="-33.9019785" lon="151.2228236"/>
+ <node id="6172852487" visible="true" version="2" lat="-33.9024430" lon="151.2230305"/>
+ <node id="6174577778" visible="true" version="1" lat="-33.9028250" lon="151.2232169"/>
+ <node id="6174577779" visible="true" version="1" lat="-33.9031484" lon="151.2233751"/>
+ <node id="6174577780" visible="true" version="1" lat="-33.9034033" lon="151.2235012"/>
+ <node id="6174577781" visible="true" version="2" lat="-33.9037277" lon="151.2236608"/>
+ <node id="6174577782" visible="true" version="2" lat="-33.9040288" lon="151.2238080"/>
+ <node id="6174577783" visible="true" version="2" lat="-33.9041713" lon="151.2238730"/>
+ <node id="6174577784" visible="true" version="2" lat="-33.9042745" lon="151.2239139"/>
+ <node id="6174595185" visible="true" version="2" lat="-33.9043533" lon="151.2239401"/>
+ <node id="6174595186" visible="true" version="2" lat="-33.9044860" lon="151.2239753"/>
+ <node id="6174595187" visible="true" version="5" lat="-33.9045445" lon="151.2239866"/>
+ <node id="6174595188" visible="true" version="2" lat="-33.9046636" lon="151.2240045"/>
+ <node id="6174595189" visible="true" version="2" lat="-33.9047443" lon="151.2240119"/>
+ <node id="6174595190" visible="true" version="2" lat="-33.9048257" lon="151.2240152"/>
+ <node id="6174595191" visible="true" version="2" lat="-33.9051138" lon="151.2239964"/>
+ <node id="6174595192" visible="true" version="2" lat="-33.9052475" lon="151.2239760"/>
+ <node id="6174595193" visible="true" version="6" lat="-33.9055989" lon="151.2239218"/>
+ <node id="6174595194" visible="true" version="2" lat="-33.9061326" lon="151.2238368"/>
+ <node id="6174595196" visible="true" version="3" lat="-33.9064283" lon="151.2237937"/>
+ <node id="6174595197" visible="true" version="3" lat="-33.9066245" lon="151.2237718"/>
+ <node id="6174595198" visible="true" version="2" lat="-33.9071728" lon="151.2237089"/>
+ <node id="6174595200" visible="true" version="2" lat="-33.9076446" lon="151.2236197"/>
+ <node id="6174595202" visible="true" version="2" lat="-33.9081779" lon="151.2235139"/>
+ <node id="6174595203" visible="true" version="2" lat="-33.9084279" lon="151.2234641"/>
+ <node id="6174595204" visible="true" version="2" lat="-33.9086141" lon="151.2234273"/>
+ <node id="6174595205" visible="true" version="2" lat="-33.9088014" lon="151.2233935"/>
+ <node id="6174595206" visible="true" version="8" lat="-33.9088900" lon="151.2233802">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="6174595207" visible="true" version="2" lat="-33.9092144" lon="151.2233366"/>
+ <node id="6174595208" visible="true" version="2" lat="-33.9095004" lon="151.2232986"/>
+ <node id="6174595210" visible="true" version="14" lat="-33.9098891" lon="151.2232507">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="incorrect"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6174595212" visible="true" version="2" lat="-33.9099758" lon="151.2232426"/>
+ <node id="6174595213" visible="true" version="7" lat="-33.9100460" lon="151.2232397">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6174595214" visible="true" version="2" lat="-33.9101019" lon="151.2232410"/>
+ <node id="6174595215" visible="true" version="2" lat="-33.9103179" lon="151.2232362"/>
+ <node id="6174595217" visible="true" version="2" lat="-33.9107218" lon="151.2231891"/>
+ <node id="6174595218" visible="true" version="2" lat="-33.9109911" lon="151.2231576"/>
+ <node id="6174595219" visible="true" version="1" lat="-33.9026816" lon="151.2231468"/>
+ <node id="6174595254" visible="true" version="2" lat="-33.9110546" lon="151.2231515"/>
+ <node id="6174595255" visible="true" version="2" lat="-33.9111177" lon="151.2231484"/>
+ <node id="6174595256" visible="true" version="2" lat="-33.9111898" lon="151.2231484"/>
+ <node id="6174595257" visible="true" version="2" lat="-33.9112615" lon="151.2231529"/>
+ <node id="6174595258" visible="true" version="2" lat="-33.9113337" lon="151.2231616"/>
+ <node id="6174595259" visible="true" version="2" lat="-33.9113957" lon="151.2231720"/>
+ <node id="6174595260" visible="true" version="2" lat="-33.9115109" lon="151.2231998"/>
+ <node id="6174595261" visible="true" version="2" lat="-33.9115713" lon="151.2232199"/>
+ <node id="6174595262" visible="true" version="2" lat="-33.9116826" lon="151.2232635"/>
+ <node id="6174595263" visible="true" version="2" lat="-33.9117329" lon="151.2232873"/>
+ <node id="6174595264" visible="true" version="2" lat="-33.9117827" lon="151.2233134"/>
+ <node id="6174595265" visible="true" version="2" lat="-33.9118715" lon="151.2233661"/>
+ <node id="6174595266" visible="true" version="3" lat="-33.9119188" lon="151.2233977">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6174595267" visible="true" version="2" lat="-33.9119570" lon="151.2234254"/>
+ <node id="6174595268" visible="true" version="2" lat="-33.9120398" lon="151.2234922"/>
+ <node id="6174595269" visible="true" version="2" lat="-33.9120905" lon="151.2235381"/>
+ <node id="6174595270" visible="true" version="2" lat="-33.9121798" lon="151.2236279"/>
+ <node id="6174595271" visible="true" version="2" lat="-33.9123334" lon="151.2237956"/>
+ <node id="6174595272" visible="true" version="2" lat="-33.9127401" lon="151.2242391"/>
+ <node id="6174595273" visible="true" version="7" lat="-33.9131879" lon="151.2247307">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6174595274" visible="true" version="2" lat="-33.9134199" lon="151.2249815"/>
+ <node id="6174595275" visible="true" version="2" lat="-33.9134614" lon="151.2250247"/>
+ <node id="6174595276" visible="true" version="2" lat="-33.9135991" lon="151.2251460"/>
+ <node id="6174595277" visible="true" version="2" lat="-33.9136542" lon="151.2251820"/>
+ <node id="6174595278" visible="true" version="2" lat="-33.9137120" lon="151.2252135"/>
+ <node id="6174595279" visible="true" version="2" lat="-33.9138317" lon="151.2252601"/>
+ <node id="6174595280" visible="true" version="2" lat="-33.9139380" lon="151.2252869"/>
+ <node id="6174595282" visible="true" version="7" lat="-33.9148449" lon="151.2254725">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6174595283" visible="true" version="2" lat="-33.9151621" lon="151.2255481"/>
+ <node id="6175031200" visible="true" version="2" lat="-33.9153835" lon="151.2256000"/>
+ <node id="6175031201" visible="true" version="2" lat="-33.9154631" lon="151.2256166"/>
+ <node id="6175031202" visible="true" version="2" lat="-33.9157049" lon="151.2256564"/>
+ <node id="6175031203" visible="true" version="2" lat="-33.9159737" lon="151.2256988"/>
+ <node id="6175031204" visible="true" version="2" lat="-33.9161948" lon="151.2257448"/>
+ <node id="6175031205" visible="true" version="2" lat="-33.9164780" lon="151.2258134"/>
+ <node id="6175031206" visible="true" version="2" lat="-33.9168135" lon="151.2258948"/>
+ <node id="6175031207" visible="true" version="2" lat="-33.9170162" lon="151.2259427"/>
+ <node id="6175031208" visible="true" version="7" lat="-33.9172905" lon="151.2260098">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6175031209" visible="true" version="4" lat="-33.9174415" lon="151.2260457">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:NSW:general"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="25"/>
+  <tag k="traffic_sign" v="AU:W8-2[25]"/>
+ </node>
+ <node id="6175031210" visible="true" version="2" lat="-33.9176272" lon="151.2260904"/>
+ <node id="6175031211" visible="true" version="7" lat="-33.9178879" lon="151.2261515">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6175031212" visible="true" version="2" lat="-33.9181235" lon="151.2262002"/>
+ <node id="6175031213" visible="true" version="2" lat="-33.9185428" lon="151.2262735"/>
+ <node id="6175031214" visible="true" version="2" lat="-33.9189980" lon="151.2263512"/>
+ <node id="6175031215" visible="true" version="2" lat="-33.9192213" lon="151.2263912"/>
+ <node id="6175031216" visible="true" version="4" lat="-33.9193185" lon="151.2264104"/>
+ <node id="6175031217" visible="true" version="4" lat="-33.9196377" lon="151.2264815"/>
+ <node id="6175031218" visible="true" version="2" lat="-33.9198418" lon="151.2265248"/>
+ <node id="6175031219" visible="true" version="2" lat="-33.9202790" lon="151.2266048"/>
+ <node id="6175031220" visible="true" version="2" lat="-33.9206181" lon="151.2266605"/>
+ <node id="6175031222" visible="true" version="2" lat="-33.9210579" lon="151.2267129"/>
+ <node id="6175031223" visible="true" version="2" lat="-33.9211836" lon="151.2267280"/>
+ <node id="6175031224" visible="true" version="7" lat="-33.9213127" lon="151.2267460">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6175031225" visible="true" version="2" lat="-33.9214784" lon="151.2267745"/>
+ <node id="6175031226" visible="true" version="2" lat="-33.9218177" lon="151.2268326"/>
+ <node id="6175031227" visible="true" version="2" lat="-33.9221926" lon="151.2268966"/>
+ <node id="6175031228" visible="true" version="3" lat="-33.9223583" lon="151.2269271"/>
+ <node id="6175031229" visible="true" version="2" lat="-33.9223707" lon="151.2269292"/>
+ <node id="6175031230" visible="true" version="2" lat="-33.9224152" lon="151.2269404"/>
+ <node id="6175031231" visible="true" version="2" lat="-33.9224672" lon="151.2269563"/>
+ <node id="6175031232" visible="true" version="2" lat="-33.9225783" lon="151.2270016"/>
+ <node id="6175031233" visible="true" version="2" lat="-33.9226287" lon="151.2270273"/>
+ <node id="6175031234" visible="true" version="7" lat="-33.9228134" lon="151.2271353">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6175031235" visible="true" version="2" lat="-33.9230179" lon="151.2272524"/>
+ <node id="6175031236" visible="true" version="2" lat="-33.9234106" lon="151.2274701"/>
+ <node id="6175031237" visible="true" version="4" lat="-33.9237330" lon="151.2276390"/>
+ <node id="6175031238" visible="true" version="2" lat="-33.9240136" lon="151.2277864"/>
+ <node id="6175031240" visible="true" version="2" lat="-33.9242551" lon="151.2279540"/>
+ <node id="6175031241" visible="true" version="2" lat="-33.9242907" lon="151.2279871"/>
+ <node id="6175031242" visible="true" version="2" lat="-33.9243248" lon="151.2280217"/>
+ <node id="6175031243" visible="true" version="2" lat="-33.9243591" lon="151.2280581"/>
+ <node id="6175032122" visible="true" version="5" lat="-33.9246740" lon="151.2284175">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6175107841" visible="true" version="2" lat="-33.8913914" lon="151.2212664"/>
+ <node id="6175107842" visible="true" version="2" lat="-33.8913494" lon="151.2212462"/>
+ <node id="6175107843" visible="true" version="2" lat="-33.8912314" lon="151.2211672"/>
+ <node id="6175107845" visible="true" version="2" lat="-33.8910405" lon="151.2209399"/>
+ <node id="6175107846" visible="true" version="2" lat="-33.8910150" lon="151.2208955"/>
+ <node id="6175107847" visible="true" version="2" lat="-33.8906425" lon="151.2201935"/>
+ <node id="6175107848" visible="true" version="2" lat="-33.8904249" lon="151.2197828"/>
+ <node id="6175107849" visible="true" version="2" lat="-33.8903124" lon="151.2195486"/>
+ <node id="6175107850" visible="true" version="2" lat="-33.8902930" lon="151.2194998"/>
+ <node id="6175107851" visible="true" version="2" lat="-33.8902175" lon="151.2192459"/>
+ <node id="6175107852" visible="true" version="2" lat="-33.8901844" lon="151.2190670"/>
+ <node id="6175107853" visible="true" version="4" lat="-33.8901392" lon="151.2187354">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="40"/>
+  <tag k="traffic_sign" v="AU:G9-390N[40]"/>
+ </node>
+ <node id="6175107854" visible="true" version="3" lat="-33.8900383" lon="151.2180528"/>
+ <node id="6175107870" visible="true" version="3" lat="-33.8899689" lon="151.2175339"/>
+ <node id="6175107871" visible="true" version="3" lat="-33.8899393" lon="151.2172982"/>
+ <node id="6175108288" visible="true" version="14" lat="-33.8818155" lon="151.2059442">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6175108290" visible="true" version="3" lat="-33.8812729" lon="151.2049893"/>
+ <node id="6175108291" visible="true" version="13" lat="-33.8812169" lon="151.2049030">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6175108292" visible="true" version="7" lat="-33.8811714" lon="151.2048582"/>
+ <node id="6175108293" visible="true" version="3" lat="-33.8811014" lon="151.2048256"/>
+ <node id="6175108294" visible="true" version="3" lat="-33.8810774" lon="151.2048213"/>
+ <node id="6175108295" visible="true" version="3" lat="-33.8810604" lon="151.2048195"/>
+ <node id="6175108296" visible="true" version="2" lat="-33.8810218" lon="151.2048219"/>
+ <node id="6175108297" visible="true" version="2" lat="-33.8809516" lon="151.2048415"/>
+ <node id="6175108298" visible="true" version="1" lat="-33.8804845" lon="151.2049989"/>
+ <node id="6175108299" visible="true" version="2" lat="-33.8797364" lon="151.2052502"/>
+ <node id="6175108300" visible="true" version="4" lat="-33.8793807" lon="151.2053699">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6175181634" visible="true" version="4" lat="-33.8836408" lon="151.2080584">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+ </node>
+ <node id="6175181635" visible="true" version="2" lat="-33.8840568" lon="151.2077345"/>
+ <node id="6175181636" visible="true" version="2" lat="-33.8842763" lon="151.2075639"/>
+ <node id="6175181637" visible="true" version="4" lat="-33.8849723" lon="151.2070223"/>
+ <node id="6175181638" visible="true" version="4" lat="-33.8849765" lon="151.2070189">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight;right"/>
+  <tag k="railway:signal:route" v="AU:LightRail:route_indicator"/>
+  <tag k="railway:signal:route:form" v="light"/>
+  <tag k="railway:signal:route:states" v="1;2;3"/>
+  <tag k="railway:signal:route:states_long" v="Platform 1;Platform 2;Platform 3"/>
+  <tag k="ref" v="SI06CEN;SD06CEN"/>
+ </node>
+ <node id="6175181639" visible="true" version="2" lat="-33.8850525" lon="151.2069738"/>
+ <node id="6175181640" visible="true" version="2" lat="-33.8850870" lon="151.2069607"/>
+ <node id="6175181641" visible="true" version="2" lat="-33.8851046" lon="151.2069557"/>
+ <node id="6175181642" visible="true" version="2" lat="-33.8851580" lon="151.2069470"/>
+ <node id="6175181643" visible="true" version="2" lat="-33.8851941" lon="151.2069450"/>
+ <node id="6175181653" visible="true" version="9" lat="-33.8856745" lon="151.2069825">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6175181654" visible="true" version="2" lat="-33.8857370" lon="151.2070273"/>
+ <node id="6175181655" visible="true" version="2" lat="-33.8857653" lon="151.2070537"/>
+ <node id="6175181656" visible="true" version="2" lat="-33.8857915" lon="151.2070840"/>
+ <node id="6175181657" visible="true" version="4" lat="-33.8858154" lon="151.2071167">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+ </node>
+ <node id="6175181660" visible="true" version="3" lat="-33.8861488" lon="151.2076984">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6175181661" visible="true" version="2" lat="-33.8864302" lon="151.2081712"/>
+ <node id="6175181662" visible="true" version="2" lat="-33.8866248" lon="151.2084539"/>
+ <node id="6175181663" visible="true" version="2" lat="-33.8866612" lon="151.2085162"/>
+ <node id="6175181664" visible="true" version="2" lat="-33.8866946" lon="151.2085789"/>
+ <node id="6175181665" visible="true" version="2" lat="-33.8867263" lon="151.2086459"/>
+ <node id="6175181666" visible="true" version="3" lat="-33.8869235" lon="151.2091200"/>
+ <node id="6175181667" visible="true" version="3" lat="-33.8871119" lon="151.2095750"/>
+ <node id="6175181668" visible="true" version="3" lat="-33.8873769" lon="151.2102151"/>
+ <node id="6175181669" visible="true" version="3" lat="-33.8876095" lon="151.2107756"/>
+ <node id="6175181670" visible="true" version="3" lat="-33.8879811" lon="151.2115914"/>
+ <node id="6175181671" visible="true" version="9" lat="-33.8880750" lon="151.2117878">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Surry Hills"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2010109"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="side" v="left"/>
+ </node>
+ <node id="6175181677" visible="true" version="7" lat="-33.8888521" lon="151.2133309">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6175181678" visible="true" version="2" lat="-33.8888926" lon="151.2134179"/>
+ <node id="6175181679" visible="true" version="3" lat="-33.8889969" lon="151.2136324"/>
+ <node id="6175181680" visible="true" version="2" lat="-33.8891036" lon="151.2138335"/>
+ <node id="6175181681" visible="true" version="3" lat="-33.8892150" lon="151.2140560"/>
+ <node id="6175181683" visible="true" version="6" lat="-33.8895919" lon="151.2149900"/>
+ <node id="6175181684" visible="true" version="2" lat="-33.8896386" lon="151.2151528"/>
+ <node id="6175181685" visible="true" version="2" lat="-33.8897669" lon="151.2159820"/>
+ <node id="6212011379" visible="true" version="2" lat="-33.8856246" lon="151.2069599"/>
+ <node id="6212011380" visible="true" version="2" lat="-33.8855365" lon="151.2069398"/>
+ <node id="6212011381" visible="true" version="2" lat="-33.8854826" lon="151.2069378"/>
+ <node id="6212011382" visible="true" version="1" lat="-33.8852741" lon="151.2069436"/>
+ <node id="6212011788" visible="true" version="4" lat="-33.8836207" lon="151.2080751">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6212011789" visible="true" version="3" lat="-33.8835586" lon="151.2081169"/>
+ <node id="6212011790" visible="true" version="2" lat="-33.8834886" lon="151.2081486"/>
+ <node id="6212011791" visible="true" version="2" lat="-33.8834350" lon="151.2081578"/>
+ <node id="6212011792" visible="true" version="2" lat="-33.8833632" lon="151.2081515"/>
+ <node id="6212011793" visible="true" version="2" lat="-33.8833453" lon="151.2081483"/>
+ <node id="6212011795" visible="true" version="2" lat="-33.8831771" lon="151.2081081"/>
+ <node id="6212011796" visible="true" version="2" lat="-33.8830811" lon="151.2080789"/>
+ <node id="6212011797" visible="true" version="2" lat="-33.8830329" lon="151.2080508"/>
+ <node id="6212011798" visible="true" version="2" lat="-33.8830172" lon="151.2080394"/>
+ <node id="6212011799" visible="true" version="2" lat="-33.8830025" lon="151.2080264"/>
+ <node id="6212011800" visible="true" version="2" lat="-33.8829048" lon="151.2078868"/>
+ <node id="6212011801" visible="true" version="2" lat="-33.8828061" lon="151.2077052"/>
+ <node id="6212011802" visible="true" version="1" lat="-33.8826519" lon="151.2074217"/>
+ <node id="6212011803" visible="true" version="4" lat="-33.8825603" lon="151.2072541">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="40"/>
+  <tag k="traffic_sign" v="AU:G9-390N[40]"/>
+ </node>
+ <node id="6212011804" visible="true" version="2" lat="-33.8825155" lon="151.2071713"/>
+ <node id="6212011805" visible="true" version="2" lat="-33.8823774" lon="151.2069177"/>
+ <node id="6212011806" visible="true" version="2" lat="-33.8822840" lon="151.2067460"/>
+ <node id="6212011807" visible="true" version="1" lat="-33.8821784" lon="151.2065523"/>
+ <node id="6212011808" visible="true" version="2" lat="-33.8820720" lon="151.2063568"/>
+ <node id="6212011809" visible="true" version="2" lat="-33.8818478" lon="151.2059912"/>
+ <node id="6433622487" visible="true" version="9" lat="-33.8899786" lon="151.2176083">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:bell" v="no"/>
+  <tag k="crossing:light" v="yes"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6433622490" visible="true" version="10" lat="-33.8899229" lon="151.2171835">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:bell" v="no"/>
+  <tag k="crossing:light" v="yes"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6449043870" visible="true" version="1" lat="-33.8891192" lon="151.2138640"/>
+ <node id="6449043871" visible="true" version="10" lat="-33.8887719" lon="151.2131604">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="6449043872" visible="true" version="10" lat="-33.8857219" lon="151.2070149">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6449043875" visible="true" version="7" lat="-33.8896125" lon="151.2150564"/>
+ <node id="6449043997" visible="true" version="2" lat="-33.8895102" lon="151.2147734"/>
+ <node id="6449044001" visible="true" version="2" lat="-33.8872645" lon="151.2099429"/>
+ <node id="6486015160" visible="true" version="7" lat="-33.8895702" lon="151.2149263">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="6486015162" visible="true" version="9" lat="-33.8864750" lon="151.2082361">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6486015166" visible="true" version="6" lat="-33.8876898" lon="151.2109691"/>
+ <node id="6486015168" visible="true" version="8" lat="-33.8859867" lon="151.2074104">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6486015170" visible="true" version="10" lat="-33.8857739" lon="151.2070629">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6486015171" visible="true" version="13" lat="-33.8864138" lon="151.2081480">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="railway" v="tram_crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6501792585" visible="true" version="4" lat="-33.8613196" lon="151.2084395"/>
+ <node id="6581009094" visible="true" version="6" lat="-33.8739241" lon="151.2068658">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Town Hall"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000459"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="side" v="left"/>
+ </node>
+ <node id="6581009096" visible="true" version="6" lat="-33.8785540" lon="151.2055336">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Chinatown"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000444"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="6581009136" visible="true" version="7" lat="-33.8613379" lon="151.2083450">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6581009137" visible="true" version="3" lat="-33.8613814" lon="151.2082645"/>
+ <node id="6581009138" visible="true" version="4" lat="-33.8614345" lon="151.2082140"/>
+ <node id="6581009140" visible="true" version="6" lat="-33.8621724" lon="151.2077555"/>
+ <node id="6581009141" visible="true" version="3" lat="-33.8623505" lon="151.2076509"/>
+ <node id="6581009142" visible="true" version="2" lat="-33.8625593" lon="151.2075681"/>
+ <node id="6581009143" visible="true" version="2" lat="-33.8626109" lon="151.2075540"/>
+ <node id="6581009144" visible="true" version="6" lat="-33.8634791" lon="151.2074840"/>
+ <node id="6581009145" visible="true" version="2" lat="-33.8642018" lon="151.2074157"/>
+ <node id="6581009151" visible="true" version="7" lat="-33.8667289" lon="151.2071475">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Wynyard"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000455"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="side" v="left"/>
+ </node>
+ <node id="6581009152" visible="true" version="8" lat="-33.8670906" lon="151.2071079">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6581009154" visible="true" version="5" lat="-33.8679739" lon="151.2070119"/>
+ <node id="6581009156" visible="true" version="2" lat="-33.8687645" lon="151.2069300"/>
+ <node id="6581009157" visible="true" version="2" lat="-33.8689180" lon="151.2069225"/>
+ <node id="6581009158" visible="true" version="7" lat="-33.8694897" lon="151.2069203">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6581009159" visible="true" version="2" lat="-33.8698824" lon="151.2069220"/>
+ <node id="6581009160" visible="true" version="3" lat="-33.8706809" lon="151.2069252">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="backward"/>
+ </node>
+ <node id="6581009162" visible="true" version="2" lat="-33.8711352" lon="151.2069341"/>
+ <node id="6581009163" visible="true" version="2" lat="-33.8719376" lon="151.2069533"/>
+ <node id="6581009164" visible="true" version="2" lat="-33.8726667" lon="151.2069841"/>
+ <node id="6581009165" visible="true" version="2" lat="-33.8729740" lon="151.2069866"/>
+ <node id="6581009167" visible="true" version="2" lat="-33.8746032" lon="151.2067593"/>
+ <node id="6581009168" visible="true" version="2" lat="-33.8755671" lon="151.2064395"/>
+ <node id="6581009170" visible="true" version="3" lat="-33.8767342" lon="151.2060536">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="railway:signal:route" v="AU:LightRail:NSW:set_route"/>
+  <tag k="railway:signal:route:form" v="sign"/>
+ </node>
+ <node id="6581009172" visible="true" version="2" lat="-33.8788754" lon="151.2054788"/>
+ <node id="6581012789" visible="true" version="8" lat="-33.8814672" lon="151.2053356">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Haymarket"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000446"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="side" v="left"/>
+ </node>
+ <node id="6585559390" visible="true" version="3" lat="-33.8663689" lon="151.2071389"/>
+ <node id="6585559391" visible="true" version="4" lat="-33.8669650" lon="151.2070774"/>
+ <node id="6585559395" visible="true" version="6" lat="-33.8717720" lon="151.2069477">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="QVB"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000457"/>
+  <tag k="side" v="left"/>
+ </node>
+ <node id="6585559396" visible="true" version="3" lat="-33.8712687" lon="151.2068970"/>
+ <node id="6585559397" visible="true" version="2" lat="-33.8718686" lon="151.2069076"/>
+ <node id="6585559400" visible="true" version="6" lat="-33.8735214" lon="151.2069239">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:electricity" v="AU:LightRail:NSW:lower_APS"/>
+  <tag k="railway:signal:electricity:form" v="sign"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:states" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="6585559403" visible="true" version="2" lat="-33.8735499" lon="151.2068752"/>
+ <node id="6585559404" visible="true" version="3" lat="-33.8741407" lon="151.2067861"/>
+ <node id="6585559405" visible="true" version="5" lat="-33.8749876" lon="151.2066427">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight;right"/>
+  <tag k="ref" v="SI04TOW"/>
+ </node>
+ <node id="6594058329" visible="true" version="9" lat="-33.8896252" lon="151.2151025">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="6594058347" visible="true" version="7" lat="-33.8899081" lon="151.2170973">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="6594058351" visible="true" version="3" lat="-33.8899853" lon="151.2176566">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6594385319" visible="true" version="3" lat="-33.8671873" lon="151.2070978">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6594385323" visible="true" version="3" lat="-33.8643989" lon="151.2074130"/>
+ <node id="6594385324" visible="true" version="3" lat="-33.8637946" lon="151.2074677"/>
+ <node id="6594385329" visible="true" version="7" lat="-33.8622709" lon="151.2076958">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6594385346" visible="true" version="4" lat="-33.8613713" lon="151.2090411">
+  <tag k="railway" v="switch"/>
+  <tag k="railway:switch" v="default"/>
+  <tag k="railway:turnout_side" v="left"/>
+ </node>
+ <node id="6594385348" visible="true" version="4" lat="-33.8613336" lon="151.2086334">
+  <tag k="railway" v="switch"/>
+  <tag k="railway:switch" v="default"/>
+  <tag k="railway:turnout_side" v="right"/>
+ </node>
+ <node id="6594385361" visible="true" version="10" lat="-33.8687256" lon="151.2069328">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6594385366" visible="true" version="6" lat="-33.8707861" lon="151.2069264">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6594385377" visible="true" version="12" lat="-33.8728161" lon="151.2069892">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6594415690" visible="true" version="6" lat="-33.8729449" lon="151.2069874">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6594415691" visible="true" version="7" lat="-33.8743578" lon="151.2068045">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6594415695" visible="true" version="8" lat="-33.8763453" lon="151.2061745">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6594415709" visible="true" version="7" lat="-33.8763872" lon="151.2061627">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6594415711" visible="true" version="7" lat="-33.8777788" lon="151.2057260">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6598301008" visible="true" version="8" lat="-33.8817502" lon="151.2058364">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6611427567" visible="true" version="3" lat="-33.8613252" lon="151.2083946"/>
+ <node id="6611427568" visible="true" version="2" lat="-33.8613228" lon="151.2084078"/>
+ <node id="6611427571" visible="true" version="4" lat="-33.8613641" lon="151.2082890"/>
+ <node id="6611427572" visible="true" version="4" lat="-33.8614120" lon="151.2082318">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+ </node>
+ <node id="6611427573" visible="true" version="2" lat="-33.8613497" lon="151.2083158"/>
+ <node id="6615755498" visible="true" version="2" lat="-33.8839590" lon="151.2078690"/>
+ <node id="6615755499" visible="true" version="2" lat="-33.8844750" lon="151.2074752"/>
+ <node id="6618515787" visible="true" version="5" lat="-33.9248999" lon="151.2287054">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="25"/>
+  <tag k="traffic_sign" v="AU:G9-390N[25]"/>
+ </node>
+ <node id="6618515788" visible="true" version="3" lat="-33.9247127" lon="151.2284594">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6618515789" visible="true" version="7" lat="-33.9245113" lon="151.2282349">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6618515790" visible="true" version="7" lat="-33.9245744" lon="151.2283109">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6687075050" visible="true" version="3" lat="-33.8613238" lon="151.2085163"/>
+ <node id="6687075056" visible="true" version="4" lat="-33.8614260" lon="151.2082208">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6687075060" visible="true" version="3" lat="-33.8614433" lon="151.2082073">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight;right"/>
+  <tag k="railway:signal:route" v="AU:LightRail:route_indicator"/>
+  <tag k="railway:signal:route:form" v="light"/>
+  <tag k="railway:signal:route:states" v="1;2;3"/>
+  <tag k="railway:signal:route:states_long" v="Platform 1;Platform 2;Platform 3"/>
+  <tag k="ref" v="SI04CIR;SD04CIR"/>
+ </node>
+ <node id="6694044609" visible="true" version="4" lat="-33.8623709" lon="151.2076412">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="6694044610" visible="true" version="5" lat="-33.8624122" lon="151.2076206">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6694044611" visible="true" version="3" lat="-33.8624252" lon="151.2076150">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="railway:signal:route" v="AU:LightRail:NSW:set_route"/>
+  <tag k="railway:signal:route:form" v="sign"/>
+ </node>
+ <node id="6694044612" visible="true" version="1" lat="-33.8625147" lon="151.2075818"/>
+ <node id="6694044615" visible="true" version="1" lat="-33.8626558" lon="151.2075446"/>
+ <node id="6694044616" visible="true" version="1" lat="-33.8627080" lon="151.2075358"/>
+ <node id="6694044635" visible="true" version="1" lat="-33.8627540" lon="151.2075312"/>
+ <node id="6694044636" visible="true" version="1" lat="-33.8627988" lon="151.2075266"/>
+ <node id="6694044637" visible="true" version="3" lat="-33.8632988" lon="151.2074938"/>
+ <node id="6694044652" visible="true" version="1" lat="-33.8682969" lon="151.2069768"/>
+ <node id="6694044653" visible="true" version="1" lat="-33.8685038" lon="151.2069537"/>
+ <node id="6694044654" visible="true" version="2" lat="-33.8686682" lon="151.2069386"/>
+ <node id="6694044655" visible="true" version="12" lat="-33.8686428" lon="151.2069409">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6694044656" visible="true" version="2" lat="-33.8686290" lon="151.2069411">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="backward"/>
+ </node>
+ <node id="6694044663" visible="true" version="3" lat="-33.8690131" lon="151.2069199">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:repeated" v="yes"/>
+  <tag k="railway:signal:speed_limit:speed" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="6694044666" visible="true" version="1" lat="-33.8690888" lon="151.2069193"/>
+ <node id="6694044667" visible="true" version="5" lat="-33.8696572" lon="151.2069209"/>
+ <node id="6694044669" visible="true" version="2" lat="-33.8728647" lon="151.2069884"/>
+ <node id="6694044672" visible="true" version="2" lat="-33.8728025" lon="151.2069889">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="backward"/>
+ </node>
+ <node id="6694044673" visible="true" version="1" lat="-33.8727125" lon="151.2069861"/>
+ <node id="6694056128" visible="true" version="2" lat="-33.8743939" lon="151.2067986"/>
+ <node id="6694056129" visible="true" version="1" lat="-33.8745237" lon="151.2067786"/>
+ <node id="6694056130" visible="true" version="1" lat="-33.8744970" lon="151.2067833"/>
+ <node id="6694056131" visible="true" version="7" lat="-33.8744713" lon="151.2067868">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6694056132" visible="true" version="2" lat="-33.8745415" lon="151.2067749">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6694056133" visible="true" version="1" lat="-33.8745149" lon="151.2067803"/>
+ <node id="6694056134" visible="true" version="1" lat="-33.8745593" lon="151.2067709"/>
+ <node id="6694056135" visible="true" version="1" lat="-33.8745858" lon="151.2067643"/>
+ <node id="6694056136" visible="true" version="1" lat="-33.8746295" lon="151.2067514"/>
+ <node id="6694056137" visible="true" version="1" lat="-33.8746558" lon="151.2067436"/>
+ <node id="6694056138" visible="true" version="2" lat="-33.8746820" lon="151.2067356">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6694056147" visible="true" version="1" lat="-33.8751192" lon="151.2066028"/>
+ <node id="6694056148" visible="true" version="1" lat="-33.8751976" lon="151.2065789"/>
+ <node id="6694056149" visible="true" version="1" lat="-33.8752499" lon="151.2065623"/>
+ <node id="6694056150" visible="true" version="1" lat="-33.8753019" lon="151.2065443"/>
+ <node id="6694056173" visible="true" version="2" lat="-33.8749005" lon="151.2066692">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6694056178" visible="true" version="1" lat="-33.8753624" lon="151.2065223"/>
+ <node id="6694056179" visible="true" version="1" lat="-33.8754133" lon="151.2065028"/>
+ <node id="6694056180" visible="true" version="1" lat="-33.8754733" lon="151.2064782"/>
+ <node id="6694056181" visible="true" version="1" lat="-33.8755247" lon="151.2064570"/>
+ <node id="6696007640" visible="true" version="2" lat="-33.8730118" lon="151.2069842"/>
+ <node id="6696007641" visible="true" version="1" lat="-33.8730639" lon="151.2069817"/>
+ <node id="6696007645" visible="true" version="1" lat="-33.8731002" lon="151.2069788"/>
+ <node id="6696007647" visible="true" version="2" lat="-33.8731233" lon="151.2069762">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6696007648" visible="true" version="1" lat="-33.8731809" lon="151.2069709"/>
+ <node id="6696007651" visible="true" version="1" lat="-33.8732258" lon="151.2069655"/>
+ <node id="6696007653" visible="true" version="1" lat="-33.8732706" lon="151.2069597"/>
+ <node id="6696007658" visible="true" version="1" lat="-33.8756101" lon="151.2064227"/>
+ <node id="6696007659" visible="true" version="1" lat="-33.8756532" lon="151.2064062"/>
+ <node id="6696007660" visible="true" version="1" lat="-33.8756963" lon="151.2063906"/>
+ <node id="6696007661" visible="true" version="1" lat="-33.8757482" lon="151.2063722"/>
+ <node id="6696007663" visible="true" version="1" lat="-33.8762609" lon="151.2062019"/>
+ <node id="6696007665" visible="true" version="1" lat="-33.8775065" lon="151.2058030"/>
+ <node id="6696007666" visible="true" version="1" lat="-33.8779615" lon="151.2056690"/>
+ <node id="6696007668" visible="true" version="7" lat="-33.8778992" lon="151.2056900">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6696007669" visible="true" version="2" lat="-33.8778491" lon="151.2057051"/>
+ <node id="6696007672" visible="true" version="1" lat="-33.8780048" lon="151.2056533"/>
+ <node id="6696007673" visible="true" version="1" lat="-33.8780567" lon="151.2056351"/>
+ <node id="6696007674" visible="true" version="1" lat="-33.8781002" lon="151.2056206"/>
+ <node id="6696007675" visible="true" version="3" lat="-33.8781439" lon="151.2056081">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="30"/>
+  <tag k="traffic_sign" v="AU:G9-390N[30]"/>
+ </node>
+ <node id="6696007680" visible="true" version="1" lat="-33.8781883" lon="151.2055972"/>
+ <node id="6696007681" visible="true" version="1" lat="-33.8782323" lon="151.2055886"/>
+ <node id="6696007683" visible="true" version="1" lat="-33.8782860" lon="151.2055791"/>
+ <node id="6696044285" visible="true" version="1" lat="-33.8783397" lon="151.2055698"/>
+ <node id="6696044288" visible="true" version="1" lat="-33.8783930" lon="151.2055607"/>
+ <node id="6696044289" visible="true" version="1" lat="-33.8784467" lon="151.2055519"/>
+ <node id="6696044291" visible="true" version="1" lat="-33.8786253" lon="151.2055217"/>
+ <node id="6696044293" visible="true" version="1" lat="-33.8787324" lon="151.2055033"/>
+ <node id="6696044298" visible="true" version="1" lat="-33.8791251" lon="151.2054362"/>
+ <node id="6696044299" visible="true" version="1" lat="-33.8791958" lon="151.2054235"/>
+ <node id="6696044300" visible="true" version="1" lat="-33.8792586" lon="151.2054085"/>
+ <node id="6696044301" visible="true" version="1" lat="-33.8793283" lon="151.2053877"/>
+ <node id="6696044303" visible="true" version="5" lat="-33.8796543" lon="151.2052784">
+  <tag k="railway" v="railway_crossing"/>
+ </node>
+ <node id="6696044304" visible="true" version="5" lat="-33.8796861" lon="151.2052677">
+  <tag k="railway" v="railway_crossing"/>
+ </node>
+ <node id="6696044308" visible="true" version="1" lat="-33.8794152" lon="151.2053582"/>
+ <node id="6696044317" visible="true" version="2" lat="-33.8795548" lon="151.2053112">
+  <tag k="railway" v="railway_crossing"/>
+ </node>
+ <node id="6696064308" visible="true" version="1" lat="-33.8804309" lon="151.2050169"/>
+ <node id="6696064310" visible="true" version="1" lat="-33.8802831" lon="151.2050663"/>
+ <node id="6696064312" visible="true" version="3" lat="-33.8805532" lon="151.2049758"/>
+ <node id="6696064328" visible="true" version="1" lat="-33.8809693" lon="151.2048355"/>
+ <node id="6696064329" visible="true" version="1" lat="-33.8809865" lon="151.2048305"/>
+ <node id="6696064330" visible="true" version="1" lat="-33.8810042" lon="151.2048257"/>
+ <node id="6696064331" visible="true" version="1" lat="-33.8810397" lon="151.2048195"/>
+ <node id="6696064332" visible="true" version="3" lat="-33.8811130" lon="151.2048291"/>
+ <node id="6696064333" visible="true" version="2" lat="-33.8811250" lon="151.2048336"/>
+ <node id="6696064334" visible="true" version="3" lat="-33.8811360" lon="151.2048382"/>
+ <node id="6696064335" visible="true" version="6" lat="-33.8811505" lon="151.2048447">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6696064336" visible="true" version="2" lat="-33.8811865" lon="151.2048709"/>
+ <node id="6696064337" visible="true" version="2" lat="-33.8812015" lon="151.2048848"/>
+ <node id="6696064338" visible="true" version="3" lat="-33.8812253" lon="151.2049137"/>
+ <node id="6696064339" visible="true" version="3" lat="-33.8812400" lon="151.2049348">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6696064340" visible="true" version="4" lat="-33.8812509" lon="151.2049539">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+ </node>
+ <node id="6696064341" visible="true" version="2" lat="-33.8812614" lon="151.2049715"/>
+ <node id="6696064345" visible="true" version="1" lat="-33.8817646" lon="151.2058629"/>
+ <node id="6696064346" visible="true" version="2" lat="-33.8818930" lon="151.2060627"/>
+ <node id="6696064347" visible="true" version="1" lat="-33.8819633" lon="151.2061708"/>
+ <node id="6696064348" visible="true" version="1" lat="-33.8820006" lon="151.2062320"/>
+ <node id="6696064351" visible="true" version="12" lat="-33.8826879" lon="151.2074880">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6696088323" visible="true" version="1" lat="-33.8829192" lon="151.2079137"/>
+ <node id="6696088324" visible="true" version="1" lat="-33.8829295" lon="151.2079315"/>
+ <node id="6696088325" visible="true" version="1" lat="-33.8829401" lon="151.2079492"/>
+ <node id="6696088326" visible="true" version="1" lat="-33.8829513" lon="151.2079664"/>
+ <node id="6696088327" visible="true" version="1" lat="-33.8829631" lon="151.2079825"/>
+ <node id="6696088328" visible="true" version="1" lat="-33.8829744" lon="151.2079984"/>
+ <node id="6696088329" visible="true" version="1" lat="-33.8829888" lon="151.2080131"/>
+ <node id="6696088330" visible="true" version="1" lat="-33.8830478" lon="151.2080612"/>
+ <node id="6696088331" visible="true" version="1" lat="-33.8830646" lon="151.2080706"/>
+ <node id="6696088332" visible="true" version="1" lat="-33.8830980" lon="151.2080858"/>
+ <node id="6696088341" visible="true" version="1" lat="-33.8831157" lon="151.2080914"/>
+ <node id="6696088342" visible="true" version="1" lat="-33.8831326" lon="151.2080969"/>
+ <node id="6696088343" visible="true" version="1" lat="-33.8833811" lon="151.2081547"/>
+ <node id="6696088344" visible="true" version="1" lat="-33.8833990" lon="151.2081565"/>
+ <node id="6696088345" visible="true" version="1" lat="-33.8834167" lon="151.2081581"/>
+ <node id="6696088346" visible="true" version="1" lat="-33.8834528" lon="151.2081558"/>
+ <node id="6696088347" visible="true" version="1" lat="-33.8834709" lon="151.2081529"/>
+ <node id="6696088348" visible="true" version="1" lat="-33.8835057" lon="151.2081432"/>
+ <node id="6696088349" visible="true" version="1" lat="-33.8835229" lon="151.2081368"/>
+ <node id="6696088350" visible="true" version="12" lat="-33.8835698" lon="151.2081100">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6696088351" visible="true" version="3" lat="-33.8836281" lon="151.2080687"/>
+ <node id="6696088361" visible="true" version="2" lat="-33.8837242" lon="151.2079934">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6696088365" visible="true" version="1" lat="-33.8841551" lon="151.2076579"/>
+ <node id="6696088367" visible="true" version="3" lat="-33.8845108" lon="151.2073814">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6696088368" visible="true" version="3" lat="-33.8846922" lon="151.2072401">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6696088371" visible="true" version="3" lat="-33.8848737" lon="151.2070989">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6696390794" visible="true" version="1" lat="-33.8850033" lon="151.2070005"/>
+ <node id="6696390795" visible="true" version="1" lat="-33.8850193" lon="151.2069907"/>
+ <node id="6696390796" visible="true" version="1" lat="-33.8850356" lon="151.2069818"/>
+ <node id="6696390797" visible="true" version="1" lat="-33.8850694" lon="151.2069666"/>
+ <node id="6696390798" visible="true" version="1" lat="-33.8851220" lon="151.2069519"/>
+ <node id="6696390799" visible="true" version="1" lat="-33.8851401" lon="151.2069490"/>
+ <node id="6696390800" visible="true" version="1" lat="-33.8851761" lon="151.2069455"/>
+ <node id="6696390801" visible="true" version="1" lat="-33.8852118" lon="151.2069444"/>
+ <node id="6696390802" visible="true" version="1" lat="-33.8853291" lon="151.2069416"/>
+ <node id="6696390830" visible="true" version="4" lat="-33.8883381" lon="151.2123424">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="6696390831" visible="true" version="1" lat="-33.8879000" lon="151.2114223"/>
+ <node id="6696390832" visible="true" version="1" lat="-33.8877575" lon="151.2111221"/>
+ <node id="6696390833" visible="true" version="1" lat="-33.8878279" lon="151.2112727"/>
+ <node id="6696390834" visible="true" version="1" lat="-33.8875252" lon="151.2105724"/>
+ <node id="6696390835" visible="true" version="1" lat="-33.8868437" lon="151.2089261"/>
+ <node id="6696390836" visible="true" version="1" lat="-33.8865866" lon="151.2083949"/>
+ <node id="6696390837" visible="true" version="9" lat="-33.8865441" lon="151.2083332">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="railway" v="tram_crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6696390838" visible="true" version="1" lat="-33.8863545" lon="151.2080486"/>
+ <node id="6696390839" visible="true" version="1" lat="-33.8862676" lon="151.2078978"/>
+ <node id="6696390840" visible="true" version="1" lat="-33.8858479" lon="151.2071688"/>
+ <node id="6696390841" visible="true" version="1" lat="-33.8856993" lon="151.2069984"/>
+ <node id="6696390842" visible="true" version="1" lat="-33.8857148" lon="151.2070093"/>
+ <node id="6696390843" visible="true" version="1" lat="-33.8857516" lon="151.2070403"/>
+ <node id="6696390845" visible="true" version="2" lat="-33.8858038" lon="151.2071002">
+  <tag k="direction" v="forward"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="6696390846" visible="true" version="1" lat="-33.8855004" lon="151.2069378"/>
+ <node id="6696390847" visible="true" version="1" lat="-33.8855184" lon="151.2069383"/>
+ <node id="6696390848" visible="true" version="1" lat="-33.8855543" lon="151.2069419"/>
+ <node id="6696390849" visible="true" version="1" lat="-33.8855721" lon="151.2069448"/>
+ <node id="6696390850" visible="true" version="10" lat="-33.8855922" lon="151.2069492">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:light" v="yes"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6696390851" visible="true" version="2" lat="-33.8856087" lon="151.2069542"/>
+ <node id="6696390852" visible="true" version="1" lat="-33.8856418" lon="151.2069667"/>
+ <node id="6696390853" visible="true" version="1" lat="-33.8856588" lon="151.2069745"/>
+ <node id="6696398803" visible="true" version="1" lat="-33.8887471" lon="151.2131072"/>
+ <node id="6696398804" visible="true" version="1" lat="-33.8887093" lon="151.2130335"/>
+ <node id="6696398805" visible="true" version="1" lat="-33.8886137" lon="151.2128624"/>
+ <node id="6696398806" visible="true" version="1" lat="-33.8884733" lon="151.2126103"/>
+ <node id="6696398807" visible="true" version="1" lat="-33.8885181" lon="151.2126919"/>
+ <node id="6696398808" visible="true" version="1" lat="-33.8889366" lon="151.2135132"/>
+ <node id="6696398809" visible="true" version="1" lat="-33.8890549" lon="151.2137421"/>
+ <node id="6696398810" visible="true" version="1" lat="-33.8891562" lon="151.2139348"/>
+ <node id="6696398811" visible="true" version="1" lat="-33.8891844" lon="151.2139898"/>
+ <node id="6696398818" visible="true" version="1" lat="-33.8894250" lon="151.2145651"/>
+ <node id="6696398820" visible="true" version="1" lat="-33.8895413" lon="151.2148503"/>
+ <node id="6696398821" visible="true" version="1" lat="-33.8896536" lon="151.2152158"/>
+ <node id="6696398822" visible="true" version="1" lat="-33.8896649" lon="151.2152682"/>
+ <node id="6696398825" visible="true" version="1" lat="-33.8896748" lon="151.2153209"/>
+ <node id="6696398827" visible="true" version="1" lat="-33.8896842" lon="151.2153742"/>
+ <node id="6696398828" visible="true" version="1" lat="-33.8896916" lon="151.2154267"/>
+ <node id="6701122699" visible="true" version="1" lat="-33.8901956" lon="151.2191405"/>
+ <node id="6701122705" visible="true" version="1" lat="-33.8902062" lon="151.2191932"/>
+ <node id="6701122706" visible="true" version="1" lat="-33.8902297" lon="151.2192977"/>
+ <node id="6701122707" visible="true" version="1" lat="-33.8902433" lon="151.2193486"/>
+ <node id="6701122708" visible="true" version="1" lat="-33.8902584" lon="151.2193996"/>
+ <node id="6701122709" visible="true" version="1" lat="-33.8902749" lon="151.2194503"/>
+ <node id="6701122715" visible="true" version="1" lat="-33.8903326" lon="151.2195970"/>
+ <node id="6701122716" visible="true" version="1" lat="-33.8903546" lon="151.2196441"/>
+ <node id="6701122717" visible="true" version="1" lat="-33.8903773" lon="151.2196909"/>
+ <node id="6701122718" visible="true" version="1" lat="-33.8904004" lon="151.2197372"/>
+ <node id="6701122728" visible="true" version="3" lat="-33.8910674" lon="151.2209832">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="60"/>
+  <tag k="traffic_sign" v="AU:G9-390N[60]"/>
+ </node>
+ <node id="6701122729" visible="true" version="1" lat="-33.8910967" lon="151.2210248"/>
+ <node id="6701122730" visible="true" version="1" lat="-33.8911271" lon="151.2210645"/>
+ <node id="6701122731" visible="true" version="1" lat="-33.8911606" lon="151.2211006"/>
+ <node id="6701122732" visible="true" version="1" lat="-33.8912697" lon="151.2211965"/>
+ <node id="6701122733" visible="true" version="1" lat="-33.8913097" lon="151.2212232"/>
+ <node id="6701122734" visible="true" version="1" lat="-33.8914344" lon="151.2212844"/>
+ <node id="6701122735" visible="true" version="4" lat="-33.8914622" lon="151.2212962">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="ref" v="SI02MRP"/>
+ </node>
+ <node id="6701122736" visible="true" version="2" lat="-33.8925614" lon="151.2215465">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6701122766" visible="true" version="3" lat="-33.8941824" lon="151.2217973">
+  <tag k="railway" v="switch"/>
+  <tag k="railway:switch" v="default"/>
+  <tag k="railway:turnout_side" v="left"/>
+ </node>
+ <node id="6701122767" visible="true" version="1" lat="-33.8930282" lon="151.2216448"/>
+ <node id="6701122768" visible="true" version="1" lat="-33.8930738" lon="151.2216469"/>
+ <node id="6701122769" visible="true" version="3" lat="-33.8931228" lon="151.2216468">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+ </node>
+ <node id="6701122770" visible="true" version="1" lat="-33.8931722" lon="151.2216464"/>
+ <node id="6701122771" visible="true" version="1" lat="-33.8932266" lon="151.2216463"/>
+ <node id="6701122772" visible="true" version="1" lat="-33.8932806" lon="151.2216484"/>
+ <node id="6701122773" visible="true" version="4" lat="-33.8933257" lon="151.2216517">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight;right"/>
+  <tag k="ref" v="SI06MRP"/>
+ </node>
+ <node id="6701143212" visible="true" version="3" lat="-33.8963954" lon="151.2221784">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:shunting" v="AU:LightRail:NSW:LM"/>
+  <tag k="railway:signal:shunting:form" v="sign"/>
+ </node>
+ <node id="6701143215" visible="true" version="1" lat="-33.8967787" lon="151.2222494"/>
+ <node id="6701143216" visible="true" version="3" lat="-33.8971749" lon="151.2223193">
+  <tag k="railway" v="switch"/>
+ </node>
+ <node id="6701143264" visible="true" version="1" lat="-33.8993899" lon="151.2226803"/>
+ <node id="6701143265" visible="true" version="1" lat="-33.8994803" lon="151.2226701"/>
+ <node id="6701143267" visible="true" version="4" lat="-33.8995673" lon="151.2226498">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="6701143268" visible="true" version="1" lat="-33.8998527" lon="151.2225437"/>
+ <node id="6701143269" visible="true" version="1" lat="-33.8999397" lon="151.2225156"/>
+ <node id="6701143270" visible="true" version="1" lat="-33.8999922" lon="151.2225030"/>
+ <node id="6701143271" visible="true" version="1" lat="-33.9000910" lon="151.2224884"/>
+ <node id="6701143272" visible="true" version="3" lat="-33.9002261" lon="151.2224875">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight"/>
+  <tag k="ref" v="SI08KEN"/>
+ </node>
+ <node id="6701143273" visible="true" version="3" lat="-33.9002712" lon="151.2224916">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="30"/>
+  <tag k="traffic_sign" v="AU:G9-390N[30]"/>
+ </node>
+ <node id="6701143274" visible="true" version="1" lat="-33.9011637" lon="151.2226422"/>
+ <node id="6701161961" visible="true" version="1" lat="-33.9016807" lon="151.2227363"/>
+ <node id="6701161962" visible="true" version="1" lat="-33.9016276" lon="151.2227246"/>
+ <node id="6701161967" visible="true" version="2" lat="-33.9017886" lon="151.2227635">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="6701161969" visible="true" version="1" lat="-33.9018656" lon="151.2227864"/>
+ <node id="6701161970" visible="true" version="1" lat="-33.9019174" lon="151.2228030"/>
+ <node id="6701161972" visible="true" version="1" lat="-33.9020480" lon="151.2228494"/>
+ <node id="6701161974" visible="true" version="1" lat="-33.9023268" lon="151.2229734"/>
+ <node id="6701161975" visible="true" version="1" lat="-33.9020986" lon="151.2228698"/>
+ <node id="6701161976" visible="true" version="1" lat="-33.9021580" lon="151.2228952"/>
+ <node id="6701161977" visible="true" version="1" lat="-33.9022341" lon="151.2229292"/>
+ <node id="6701227986" visible="true" version="1" lat="-33.9044314" lon="151.2239623"/>
+ <node id="6701227987" visible="true" version="4" lat="-33.9045837" lon="151.2239937"/>
+ <node id="6701227988" visible="true" version="1" lat="-33.9049067" lon="151.2240143"/>
+ <node id="6701227992" visible="true" version="1" lat="-33.9049608" lon="151.2240117"/>
+ <node id="6701227993" visible="true" version="1" lat="-33.9050326" lon="151.2240061"/>
+ <node id="6701227994" visible="true" version="8" lat="-33.9051907" lon="151.2239847">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+ </node>
+ <node id="6701227999" visible="true" version="1" lat="-33.9070659" lon="151.2237240"/>
+ <node id="6701228000" visible="true" version="1" lat="-33.9069214" lon="151.2237401"/>
+ <node id="6701228001" visible="true" version="2" lat="-33.9068367" lon="151.2237498"/>
+ <node id="6701228002" visible="true" version="2" lat="-33.9065294" lon="151.2237817"/>
+ <node id="6701228003" visible="true" version="1" lat="-33.9073514" lon="151.2236776"/>
+ <node id="6701228006" visible="true" version="1" lat="-33.9098058" lon="151.2232583"/>
+ <node id="6701228008" visible="true" version="1" lat="-33.9101653" lon="151.2232423"/>
+ <node id="6701228009" visible="true" version="1" lat="-33.9102463" lon="151.2232404"/>
+ <node id="6701228010" visible="true" version="1" lat="-33.9104083" lon="151.2232270"/>
+ <node id="6701228012" visible="true" version="1" lat="-33.9125133" lon="151.2239916"/>
+ <node id="6701228013" visible="true" version="1" lat="-33.9122268" lon="151.2236785"/>
+ <node id="6701228014" visible="true" version="1" lat="-33.9121396" lon="151.2235861"/>
+ <node id="6701228016" visible="true" version="1" lat="-33.9119950" lon="151.2234545"/>
+ <node id="6701228017" visible="true" version="9" lat="-33.9118360" lon="151.2233458">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6701228018" visible="true" version="1" lat="-33.9116315" lon="151.2232419"/>
+ <node id="6701228019" visible="true" version="1" lat="-33.9114486" lon="151.2231835"/>
+ <node id="6702023191" visible="true" version="2" lat="-33.9247699" lon="151.2285283"/>
+ <node id="6702023192" visible="true" version="2" lat="-33.9248307" lon="151.2286076"/>
+ <node id="6702023193" visible="true" version="5" lat="-33.9249919" lon="151.2288403">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Juniors Kingsford"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="operator" v="Transdev"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="203289"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="6702032385" visible="true" version="1" lat="-33.9135026" lon="151.2250653"/>
+ <node id="6702032386" visible="true" version="1" lat="-33.9135533" lon="151.2251108"/>
+ <node id="6702032387" visible="true" version="1" lat="-33.9137712" lon="151.2252388"/>
+ <node id="6702032388" visible="true" version="1" lat="-33.9138844" lon="151.2252744"/>
+ <node id="6702032389" visible="true" version="1" lat="-33.9139906" lon="151.2252979"/>
+ <node id="6702032390" visible="true" version="3" lat="-33.9147014" lon="151.2254408"/>
+ <node id="6702032391" visible="true" version="1" lat="-33.9145512" lon="151.2254096"/>
+ <node id="6702032392" visible="true" version="6" lat="-33.9150028" lon="151.2255090">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="6702032393" visible="true" version="1" lat="-33.9155433" lon="151.2256316"/>
+ <node id="6702032394" visible="true" version="1" lat="-33.9156236" lon="151.2256448"/>
+ <node id="6702032395" visible="true" version="1" lat="-33.9157942" lon="151.2256703"/>
+ <node id="6702032396" visible="true" version="1" lat="-33.9158832" lon="151.2256837"/>
+ <node id="6702032397" visible="true" version="1" lat="-33.9160627" lon="151.2257158"/>
+ <node id="6702032405" visible="true" version="1" lat="-33.9188641" lon="151.2263285"/>
+ <node id="6702032407" visible="true" version="5" lat="-33.9194277" lon="151.2264341">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="6702032409" visible="true" version="1" lat="-33.9207975" lon="151.2266839"/>
+ <node id="6702032410" visible="true" version="1" lat="-33.9208780" lon="151.2266925"/>
+ <node id="6702032411" visible="true" version="1" lat="-33.9209593" lon="151.2267017"/>
+ <node id="6702032414" visible="true" version="1" lat="-33.9219960" lon="151.2268630"/>
+ <node id="6702032420" visible="true" version="1" lat="-33.9225276" lon="151.2269790"/>
+ <node id="6702032421" visible="true" version="1" lat="-33.9226776" lon="151.2270545"/>
+ <node id="6702032422" visible="true" version="1" lat="-33.9231890" lon="151.2273502"/>
+ <node id="6702032425" visible="true" version="1" lat="-33.9235924" lon="151.2275653"/>
+ <node id="6702032430" visible="true" version="1" lat="-33.9240543" lon="151.2278090"/>
+ <node id="6702032431" visible="true" version="1" lat="-33.9240953" lon="151.2278335"/>
+ <node id="6702032432" visible="true" version="1" lat="-33.9241342" lon="151.2278592"/>
+ <node id="6702032433" visible="true" version="1" lat="-33.9241733" lon="151.2278871"/>
+ <node id="6702032434" visible="true" version="1" lat="-33.9242112" lon="151.2279166"/>
+ <node id="6737894756" visible="true" version="6" lat="-33.8797499" lon="151.2052456">
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6737894761" visible="true" version="6" lat="-33.8795147" lon="151.2053248">
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6766449273" visible="true" version="2" lat="-33.8701373" lon="151.2069227"/>
+ <node id="6766487586" visible="true" version="7" lat="-33.8650233" lon="151.2073386">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6766487594" visible="true" version="7" lat="-33.8645875" lon="151.2073790">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6766487606" visible="true" version="12" lat="-33.8637547" lon="151.2074604">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6839463779" visible="true" version="13" lat="-33.8816495" lon="151.2056614">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6839485003" visible="true" version="9" lat="-33.8789665" lon="151.2054632">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="6914021332" visible="true" version="2" lat="-33.8933523" lon="151.2217233"/>
+ <node id="6914021338" visible="true" version="2" lat="-33.8940488" lon="151.2218393"/>
+ <node id="6914021342" visible="true" version="2" lat="-33.8933919" lon="151.2217300"/>
+ <node id="6914021358" visible="true" version="1" lat="-33.8933385" lon="151.2217555"/>
+ <node id="6914021359" visible="true" version="2" lat="-33.8940441" lon="151.2218808"/>
+ <node id="6914445965" visible="true" version="1" lat="-33.8882825" lon="151.2121623"/>
+ <node id="6914445974" visible="true" version="1" lat="-33.8879829" lon="151.2115322"/>
+ <node id="6914474500" visible="true" version="1" lat="-33.8879715" lon="151.2115398"/>
+ <node id="6914474501" visible="true" version="1" lat="-33.8879949" lon="151.2115242"/>
+ <node id="6914474502" visible="true" version="1" lat="-33.8882941" lon="151.2121544"/>
+ <node id="6914474503" visible="true" version="1" lat="-33.8882707" lon="151.2121704"/>
+ <node id="6914569338" visible="true" version="8" lat="-33.8839420" lon="151.2078239">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Central Chalmers Street"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="network:wikidata" v="Q771666"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000448"/>
+  <tag k="side" v="left"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="6926037428" visible="true" version="2" lat="-33.8813196" lon="151.2049983"/>
+ <node id="6926037429" visible="true" version="2" lat="-33.8816461" lon="151.2055967"/>
+ <node id="6926037444" visible="true" version="2" lat="-33.8813009" lon="151.2050132"/>
+ <node id="6926037445" visible="true" version="3" lat="-33.8813254" lon="151.2049939"/>
+ <node id="6926037446" visible="true" version="3" lat="-33.8816528" lon="151.2055913"/>
+ <node id="6926037447" visible="true" version="2" lat="-33.8816298" lon="151.2056097"/>
+ <node id="6926074453" visible="true" version="1" lat="-33.8788766" lon="151.2055185"/>
+ <node id="6926074454" visible="true" version="2" lat="-33.8782792" lon="151.2056235"/>
+ <node id="6926074458" visible="true" version="1" lat="-33.8782768" lon="151.2055993"/>
+ <node id="6926074459" visible="true" version="1" lat="-33.8788737" lon="151.2054947"/>
+ <node id="6927027604" visible="true" version="8" lat="-33.8782449" lon="151.2055864">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:markings" v="no"/>
+  <tag k="maxheight:signed" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="6927086297" visible="true" version="6" lat="-33.8638668" lon="151.2074478">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Bridge Street"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000452"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="6928846251" visible="true" version="1" lat="-33.8741444" lon="151.2068200"/>
+ <node id="6928846252" visible="true" version="1" lat="-33.8735535" lon="151.2069091"/>
+ <node id="6928886471" visible="true" version="1" lat="-33.8718680" lon="151.2069421"/>
+ <node id="6928886472" visible="true" version="1" lat="-33.8712679" lon="151.2069283"/>
+ <node id="6928892321" visible="true" version="1" lat="-33.8669675" lon="151.2071119"/>
+ <node id="6928892322" visible="true" version="1" lat="-33.8663714" lon="151.2071735"/>
+ <node id="6929090425" visible="true" version="4" lat="-33.8637961" lon="151.2074923"/>
+ <node id="6929090426" visible="true" version="3" lat="-33.8644375" lon="151.2074341"/>
+ <node id="6929098735" visible="true" version="1" lat="-33.8614293" lon="151.2096202"/>
+ <node id="6929098736" visible="true" version="1" lat="-33.8614356" lon="151.2096887"/>
+ <node id="6929098737" visible="true" version="1" lat="-33.8614316" lon="151.2096892"/>
+ <node id="6929098738" visible="true" version="1" lat="-33.8614984" lon="151.2104168"/>
+ <node id="6929098739" visible="true" version="2" lat="-33.8615034" lon="151.2104162"/>
+ <node id="6929098740" visible="true" version="2" lat="-33.8615098" lon="151.2104844"/>
+ <node id="6929339068" visible="true" version="1" lat="-33.8644360" lon="151.2074125"/>
+ <node id="6929339069" visible="true" version="1" lat="-33.8643990" lon="151.2074161"/>
+ <node id="6935922359" visible="true" version="1" lat="-33.8760679" lon="151.2062660"/>
+ <node id="6936407760" visible="true" version="10" lat="-33.8688072" lon="151.2069268">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6946325356" visible="true" version="2" lat="-33.8666274" lon="151.2071122"/>
+ <node id="6946325360" visible="true" version="1" lat="-33.8663702" lon="151.2071573"/>
+ <node id="6946325368" visible="true" version="5" lat="-33.8656080" lon="151.2072697">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6946325377" visible="true" version="1" lat="-33.8669661" lon="151.2070922"/>
+ <node id="6946336271" visible="true" version="1" lat="-33.8615223" lon="151.2104827"/>
+ <node id="6946336272" visible="true" version="1" lat="-33.8614445" lon="151.2096183"/>
+ <node id="6946456179" visible="true" version="1" lat="-33.8715805" lon="151.2069025"/>
+ <node id="6946457386" visible="true" version="1" lat="-33.8712683" lon="151.2069126"/>
+ <node id="6946457388" visible="true" version="1" lat="-33.8718683" lon="151.2069246"/>
+ <node id="6946505809" visible="true" version="1" lat="-33.8738622" lon="151.2068281"/>
+ <node id="6946505812" visible="true" version="1" lat="-33.8735519" lon="151.2068942"/>
+ <node id="6946505818" visible="true" version="10" lat="-33.8742988" lon="151.2068121">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="6946505821" visible="true" version="1" lat="-33.8741427" lon="151.2068042"/>
+ <node id="6946691818" visible="true" version="4" lat="-33.8844984" lon="151.2073918"/>
+ <node id="6946691823" visible="true" version="1" lat="-33.8844875" lon="151.2074992"/>
+ <node id="6946691828" visible="true" version="6" lat="-33.8838556" lon="151.2078904">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="6993877458" visible="true" version="1" lat="-33.8839743" lon="151.2078978"/>
+ <node id="7053939943" visible="true" version="5" lat="-33.8614727" lon="151.2101460">
+  <tag k="gtfs:stop_code" v="2000449"/>
+  <tag k="gtfs:stop_id" v="2000449"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Circular Quay"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="network:wikidata" v="Q771666"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="2000449"/>
+  <tag k="side" v="right"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="7094883583" visible="true" version="5" lat="-33.8878860" lon="151.2113925">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="7094901685" visible="true" version="7" lat="-33.8883625" lon="151.2123886">
+  <tag k="description" v="covered up and not used"/>
+  <tag k="disused:highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="7125451289" visible="true" version="5" lat="-33.8674684" lon="151.2070681">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="7676088867" visible="true" version="5" lat="-33.8996841" lon="151.2226113">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="railway" v="tram_crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="7677850964" visible="true" version="1" lat="-33.9169505" lon="151.2260086"/>
+ <node id="7677850965" visible="true" version="1" lat="-33.9163289" lon="151.2258607"/>
+ <node id="7677850971" visible="true" version="3" lat="-33.9163393" lon="151.2257803">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="UNSW Anzac Parade"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="203358"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="7677850978" visible="true" version="4" lat="-33.9160903" lon="151.2257219">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+ </node>
+ <node id="7677882187" visible="true" version="1" lat="-33.9055148" lon="151.2239962"/>
+ <node id="7677882194" visible="true" version="3" lat="-33.9055167" lon="151.2239354">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="ES Marks"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="203354"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="7678533177" visible="true" version="1" lat="-33.9090574" lon="151.2234215"/>
+ <node id="7678533178" visible="true" version="1" lat="-33.9096771" lon="151.2233335"/>
+ <node id="7678533180" visible="true" version="3" lat="-33.9090713" lon="151.2233558">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Kensington"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="203356"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="7678563397" visible="true" version="2" lat="-33.9221633" lon="151.2269379"/>
+ <node id="7678563398" visible="true" version="2" lat="-33.9221610" lon="151.2269602"/>
+ <node id="7678563399" visible="true" version="1" lat="-33.9215567" lon="151.2268548"/>
+ <node id="7678563408" visible="true" version="1" lat="-33.9215595" lon="151.2268289"/>
+ <node id="7678563409" visible="true" version="3" lat="-33.9215723" lon="151.2267906">
+  <tag k="light_rail" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Kingsford"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="203287"/>
+  <tag k="side" v="right"/>
+ </node>
+ <node id="7678563745" visible="true" version="2" lat="-33.9248684" lon="151.2288087"/>
+ <node id="7678563746" visible="true" version="2" lat="-33.9249164" lon="151.2287621"/>
+ <node id="7678563747" visible="true" version="2" lat="-33.9253680" lon="151.2294357"/>
+ <node id="7678563748" visible="true" version="2" lat="-33.9253226" lon="151.2294778"/>
+ <node id="7678563761" visible="true" version="2" lat="-33.9253463" lon="151.2294575"/>
+ <node id="7678563783" visible="true" version="2" lat="-33.9248885" lon="151.2287888"/>
+ <node id="7765357596" visible="true" version="4" lat="-33.8803236" lon="151.2050528"/>
+ <node id="7825119139" visible="true" version="1" lat="-33.9226450" lon="151.2270363"/>
+ <node id="7825119140" visible="true" version="1" lat="-33.9224920" lon="151.2269656"/>
+ <node id="7881047670" visible="true" version="1" lat="-33.9055128" lon="151.2239736"/>
+ <node id="7881056800" visible="true" version="1" lat="-33.9169550" lon="151.2259836"/>
+ <node id="7881056801" visible="true" version="2" lat="-33.9163341" lon="151.2258320"/>
+ <node id="7881080687" visible="true" version="1" lat="-33.9096752" lon="151.2233129"/>
+ <node id="7881080689" visible="true" version="1" lat="-33.9090550" lon="151.2233979"/>
+ <node id="8093932462" visible="true" version="7" lat="-33.8762931" lon="151.2061913">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="8484431373" visible="true" version="1" lat="-33.8933878" lon="151.2217641"/>
+ <node id="9040044471" visible="true" version="1" lat="-33.9067352" lon="151.2237606"/>
+ <node id="9329042141" visible="true" version="2" lat="-33.8820473" lon="151.2063125"/>
+ <node id="9329042150" visible="true" version="2" lat="-33.8826347" lon="151.2073929"/>
+ <node id="9357192949" visible="true" version="9" lat="-33.8731059" lon="151.2069783">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="9372690016" visible="true" version="7" lat="-33.9072400" lon="151.2236976">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="9385099970" visible="true" version="1" lat="-33.8931095" lon="151.2216468"/>
+ <node id="9385099971" visible="true" version="1" lat="-33.8941716" lon="151.2217954"/>
+ <node id="9385099974" visible="true" version="1" lat="-33.8991772" lon="151.2226634">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="9385111024" visible="true" version="2" lat="-33.8999056" lon="151.2225262">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="9952606463" visible="true" version="3" lat="-33.8900799" lon="151.2182968">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="9989600605" visible="true" version="3" lat="-33.9130972" lon="151.2246292">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9989600609" visible="true" version="4" lat="-33.9132878" lon="151.2248373">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+ </node>
+ <node id="10062990146" visible="true" version="1" lat="-33.8614198" lon="151.2095656">
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="10069883333" visible="true" version="6" lat="-33.9193252" lon="151.2264118">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="10185680976" visible="true" version="8" lat="-33.8633309" lon="151.2074918">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="10185681004" visible="true" version="8" lat="-33.8613209" lon="151.2084272">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="10185681007" visible="true" version="1" lat="-33.8613335" lon="151.2083602"/>
+ <node id="10213814583" visible="true" version="2" lat="-33.8805252" lon="151.2049852">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="10217195163" visible="true" version="7" lat="-33.8776890" lon="151.2057508">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="10223445849" visible="true" version="8" lat="-33.8764749" lon="151.2061343">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="10228258049" visible="true" version="3" lat="-33.8613884" lon="151.2082567"/>
+ <node id="10554083502" visible="true" version="2" lat="-33.8651253" lon="151.2073266">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="10554083504" visible="true" version="2" lat="-33.8676482" lon="151.2070475">
+  <tag k="railway" v="tram_crossing"/>
+ </node>
+ <node id="11036404278" visible="true" version="2" lat="-33.8928986" lon="151.2216222">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="level_crossing"/>
+ </node>
+ <node id="11245122935" visible="true" version="1" lat="-33.9102128" lon="151.2232412">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11250684386" visible="true" version="3" lat="-33.8613199" lon="151.2084718"/>
+ <node id="11254685751" visible="true" version="1" lat="-33.8827127" lon="151.2075336">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11254699876" visible="true" version="1" lat="-33.8779374" lon="151.2056771">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11254701862" visible="true" version="2" lat="-33.8765032" lon="151.2061244">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11256964908" visible="true" version="5" lat="-33.8708638" lon="151.2069283">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="no"/>
+ </node>
+ <node id="11256964912" visible="true" version="7" lat="-33.8707040" lon="151.2069261">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="no"/>
+ </node>
+ <node id="11256964918" visible="true" version="1" lat="-33.8708858" lon="151.2069288">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11257064610" visible="true" version="1" lat="-33.8688228" lon="151.2069261">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11258849176" visible="true" version="1" lat="-33.8818375" lon="151.2059762">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11259015855" visible="true" version="1" lat="-33.8637821" lon="151.2074563">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11268689312" visible="true" version="1" lat="-33.8954710" lon="151.2220197">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11295240767" visible="true" version="2" lat="-33.8839365" lon="151.2078282">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight"/>
+  <tag k="ref" v="SI02CEN"/>
+ </node>
+ <node id="11295240768" visible="true" version="3" lat="-33.8844450" lon="151.2074332">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;left"/>
+  <tag k="ref" v="SI04CEN"/>
+ </node>
+ <node id="11308690304" visible="true" version="1" lat="-33.9133118" lon="151.2248635">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11308797185" visible="true" version="2" lat="-33.8889066" lon="151.2134482">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="11308797188" visible="true" version="1" lat="-33.8889231" lon="151.2134839">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11308797195" visible="true" version="2" lat="-33.8884333" lon="151.2125303"/>
+ <node id="11368202755" visible="true" version="3" lat="-33.8899875" lon="151.2176730">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="10"/>
+  <tag k="traffic_sign" v="AU:G9-390N[10]"/>
+ </node>
+ <node id="11368202756" visible="true" version="2" lat="-33.8899705" lon="151.2175458">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:states" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="11368202759" visible="true" version="2" lat="-33.8899402" lon="151.2173049">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:states" v="40"/>
+  <tag k="traffic_sign" v="AU:G9-390N[40]"/>
+ </node>
+ <node id="11368202924" visible="true" version="1" lat="-33.8948959" lon="151.2219192"/>
+ <node id="11368202953" visible="true" version="1" lat="-33.8951006" lon="151.2219542"/>
+ <node id="11368202954" visible="true" version="1" lat="-33.8939411" lon="151.2217559"/>
+ <node id="11368202955" visible="true" version="1" lat="-33.8936557" lon="151.2217069"/>
+ <node id="11368202957" visible="true" version="3" lat="-33.8944690" lon="151.2218452">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight"/>
+  <tag k="ref" v="SI08MRP"/>
+ </node>
+ <node id="11368202987" visible="true" version="3" lat="-33.8933110" lon="151.2216506">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="25"/>
+  <tag k="traffic_sign" v="AU:G9-390N[25]"/>
+ </node>
+ <node id="11368202988" visible="true" version="1" lat="-33.8962310" lon="151.2221501"/>
+ <node id="11368202989" visible="true" version="3" lat="-33.8940442" lon="151.2217719">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:stop" v="AU:LightRail:fixed_red"/>
+  <tag k="railway:signal:stop:form" v="sign"/>
+ </node>
+ <node id="11368203067" visible="true" version="2" lat="-33.8928256" lon="151.2216064"/>
+ <node id="11370467755" visible="true" version="1" lat="-33.9248904" lon="151.2288267"/>
+ <node id="11370467756" visible="true" version="1" lat="-33.9249090" lon="151.2288463"/>
+ <node id="11370467757" visible="true" version="1" lat="-33.9253115" lon="151.2294525"/>
+ <node id="11370467758" visible="true" version="1" lat="-33.9252962" lon="151.2294214"/>
+ <node id="11370476686" visible="true" version="1" lat="-33.9253345" lon="151.2294676"/>
+ <node id="11370476706" visible="true" version="1" lat="-33.9253557" lon="151.2294481"/>
+ <node id="11370476758" visible="true" version="1" lat="-33.9249126" lon="151.2287657"/>
+ <node id="11370476761" visible="true" version="1" lat="-33.9249004" lon="151.2287774"/>
+ <node id="11370476762" visible="true" version="1" lat="-33.9248794" lon="151.2287971"/>
+ <node id="11374642943" visible="true" version="1" lat="-33.8797870" lon="151.2052331">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11374642944" visible="true" version="3" lat="-33.8798163" lon="151.2052233">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight"/>
+  <tag k="ref" v="SI02CHI"/>
+ </node>
+ <node id="11374775245" visible="true" version="3" lat="-33.8614250" lon="151.2096165">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight"/>
+  <tag k="railway:signal:position" v="right"/>
+  <tag k="ref" v="SI02CIR"/>
+ </node>
+ <node id="11374775246" visible="true" version="1" lat="-33.8614310" lon="151.2096882"/>
+ <node id="11374775248" visible="true" version="2" lat="-33.8742278" lon="151.2068220">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:electricity" v="AU:LightRail:NSW:raise_OHW"/>
+  <tag k="railway:signal:electricity:form" v="sign"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:states" v="20"/>
+  <tag k="ref" v="SI02TOW"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="11374775253" visible="true" version="3" lat="-33.8614269" lon="151.2096413">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:position" v="right"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:states" v="15"/>
+  <tag k="traffic_sign" v="AU:G9-390N[15]"/>
+  <tag k="traffic_sign:direction" v="backward"/>
+ </node>
+ <node id="11374775254" visible="true" version="2" lat="-33.8614226" lon="151.2095970"/>
+ <node id="11376989533" visible="true" version="2" lat="-33.8621481" lon="151.2077701"/>
+ <node id="11420032136" visible="true" version="1" lat="-33.9229170" lon="151.2271937">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11420032140" visible="true" version="2" lat="-33.9228879" lon="151.2271767">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="11420032149" visible="true" version="2" lat="-33.9227302" lon="151.2270854">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="11443032584" visible="true" version="1" lat="-33.9179935" lon="151.2261734">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11508205597" visible="true" version="1" lat="-33.8615061" lon="151.2104460"/>
+ <node id="11508205633" visible="true" version="2" lat="-33.8657034" lon="151.2072593">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:repeated" v="yes"/>
+  <tag k="railway:signal:speed_limit:speed" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="11508205634" visible="true" version="2" lat="-33.8655793" lon="151.2072731">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="11508205635" visible="true" version="2" lat="-33.8632843" lon="151.2074948"/>
+ <node id="11508205636" visible="true" version="2" lat="-33.8621268" lon="151.2077833"/>
+ <node id="11508205638" visible="true" version="2" lat="-33.8662641" lon="151.2071982">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:repeated" v="yes"/>
+  <tag k="railway:signal:speed_limit:speed" v="20"/>
+  <tag k="traffic_sign" v="AU:G9-390N[20]"/>
+ </node>
+ <node id="11508205641" visible="true" version="2" lat="-33.8742187" lon="151.2068233"/>
+ <node id="11508205645" visible="true" version="2" lat="-33.8819032" lon="151.2060784">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="30"/>
+  <tag k="traffic_sign" v="AU:G9-390N[30]"/>
+ </node>
+ <node id="11508205646" visible="true" version="2" lat="-33.8638013" lon="151.2074544">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="40"/>
+  <tag k="traffic_sign" v="AU:G9-390N[40]"/>
+ </node>
+ <node id="11513803344" visible="true" version="5" lat="-33.9212134" lon="151.2267323">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="11513803367" visible="true" version="5" lat="-33.9214243" lon="151.2267654">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="11513803368" visible="true" version="1" lat="-33.9214672" lon="151.2267726">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11518482140" visible="true" version="1" lat="-33.9150299" lon="151.2255160">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11518776443" visible="true" version="3" lat="-33.8924389" lon="151.2215189">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="backward"/>
+  <tag k="railway:signal:main" v="AU:LightRail:NSW:SI"/>
+  <tag k="railway:signal:main:form" v="light"/>
+  <tag k="railway:signal:main:states" v="stop;straight;left"/>
+  <tag k="ref" v="SI04MRP"/>
+ </node>
+ <node id="11518776448" visible="true" version="2" lat="-33.9050877" lon="151.2239995">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="50"/>
+  <tag k="traffic_sign" v="AU:G9-390N[50]"/>
+ </node>
+ <node id="11518776449" visible="true" version="1" lat="-33.9062167" lon="151.2238245">
+  <tag k="traffic_sign" v="AU:W8-2[25]"/>
+  <tag k="traffic_sign:direction" v="forward"/>
+ </node>
+ <node id="11518776452" visible="true" version="2" lat="-33.9087774" lon="151.2233978">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="50"/>
+  <tag k="traffic_sign" v="AU:G9-390N[50]"/>
+ </node>
+ <node id="11518776460" visible="true" version="1" lat="-33.9222376" lon="151.2269049">
+  <tag k="traffic_sign" v="AU:W8-2[25]"/>
+  <tag k="traffic_sign:direction" v="forward"/>
+ </node>
+ <node id="11518776461" visible="true" version="2" lat="-33.9211334" lon="151.2267220">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="50"/>
+  <tag k="traffic_sign" v="AU:G9-390N[50]"/>
+ </node>
+ <node id="11518776462" visible="true" version="2" lat="-33.9158578" lon="151.2256799">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="50"/>
+  <tag k="traffic_sign" v="AU:G9-390N[50]"/>
+ </node>
+ <node id="11518776463" visible="true" version="2" lat="-33.9146756" lon="151.2254354">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="30"/>
+  <tag k="traffic_sign" v="AU:G9-390N[30]"/>
+ </node>
+ <node id="11518776464" visible="true" version="2" lat="-33.9130252" lon="151.2245506">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="40"/>
+  <tag k="traffic_sign" v="AU:G9-390N[40]"/>
+ </node>
+ <node id="11518776467" visible="true" version="2" lat="-33.9102735" lon="151.2232388">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="35"/>
+  <tag k="traffic_sign" v="AU:G9-390N[35]"/>
+ </node>
+ <node id="11518776468" visible="true" version="2" lat="-33.9099068" lon="151.2232490">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:NSW:general"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="25"/>
+  <tag k="traffic_sign" v="AU:W8-2[25]"/>
+ </node>
+ <node id="11518783069" visible="true" version="1" lat="-33.9066152" lon="151.2237728"/>
+ <node id="11518783070" visible="true" version="5" lat="-33.8989199" lon="151.2226192">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:shunting" v="AU:LightRail:NSW:SZ"/>
+  <tag k="railway:signal:shunting:form" v="sign"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="60"/>
+  <tag k="traffic_sign" v="AU:G9-390N[60]"/>
+ </node>
+ <node id="11518783100" visible="true" version="1" lat="-33.8955068" lon="151.2220258"/>
+ <node id="11518783101" visible="true" version="2" lat="-33.8931310" lon="151.2216467">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="25"/>
+  <tag k="traffic_sign" v="AU:G9-390N[25]"/>
+ </node>
+ <node id="11518783102" visible="true" version="3" lat="-33.8915012" lon="151.2213100">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:speed_limit" v="AU:LightRail:G9-390N"/>
+  <tag k="railway:signal:speed_limit:form" v="sign"/>
+  <tag k="railway:signal:speed_limit:speed" v="30"/>
+  <tag k="traffic_sign" v="AU:G9-390N[30]"/>
+ </node>
+ <node id="11523706530" visible="true" version="5" lat="-33.9195437" lon="151.2264592">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="yes"/>
+ </node>
+ <node id="11523738875" visible="true" version="1" lat="-33.9195750" lon="151.2264674">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11536065028" visible="true" version="1" lat="-33.9061137" lon="151.2238828"/>
+ <node id="11536065029" visible="true" version="1" lat="-33.9061161" lon="151.2239068"/>
+ <node id="11536065033" visible="true" version="1" lat="-33.9061142" lon="151.2238875"/>
+ <node id="11581212978" visible="true" version="1" lat="-33.8865691" lon="151.2083696">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11750014773" visible="true" version="1" lat="-33.8637321" lon="151.2074633"/>
+ <node id="11750014781" visible="true" version="2" lat="-33.8686820" lon="151.2069376"/>
+ <node id="11750014783" visible="true" version="2" lat="-33.8687857" lon="151.2069282"/>
+ <node id="11750079537" visible="true" version="1" lat="-33.8707296" lon="151.2069265"/>
+ <node id="11765870392" visible="true" version="1" lat="-33.9089638" lon="151.2233703">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="11766000684" visible="true" version="1" lat="-33.8708386" lon="151.2069275"/>
+ <node id="11786803609" visible="true" version="1" lat="-33.8763390" lon="151.2061759"/>
+ <node id="11786803611" visible="true" version="2" lat="-33.8764133" lon="151.2061546"/>
+ <node id="11791043127" visible="true" version="1" lat="-33.8777263" lon="151.2057405"/>
+ <node id="11813530297" visible="true" version="1" lat="-33.8743190" lon="151.2068096"/>
+ <node id="11900247271" visible="true" version="1" lat="-33.8931600" lon="151.2216465"/>
+ <node id="11900247275" visible="true" version="1" lat="-33.8933418" lon="151.2217215"/>
+ <node id="11971966101" visible="true" version="2" lat="-33.8916487" lon="151.2213425">
+  <tag k="railway" v="signal"/>
+  <tag k="railway:signal:direction" v="forward"/>
+  <tag k="railway:signal:position" v="left"/>
+  <tag k="railway:signal:shunting" v="AU:LightRail:NSW:LM"/>
+  <tag k="railway:signal:shunting:form" v="sign"/>
+ </node>
+ <node id="12019993827" visible="true" version="1" lat="-33.8844766" lon="151.2074782"/>
+ <node id="12075005910" visible="true" version="1" lat="-33.9073243" lon="151.2236825">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="12854891990" visible="true" version="1" lat="-33.8816897" lon="151.2057313">
+  <tag k="railway" v="tram_level_crossing"/>
+ </node>
+ <node id="12951524880" visible="true" version="2" lat="-33.9244706" lon="151.2281876">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="railway" v="crossing"/>
+ </node>
+ <node id="13245393569" visible="true" version="1" lat="-33.9052973" lon="151.2239685">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13245444302" visible="true" version="1" lat="-33.9161426" lon="151.2257333">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13245477755" visible="true" version="1" lat="-33.8896319" lon="151.2151277">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <way id="659304337" visible="true" version="14">
+  <nd ref="11518776448"/>
+  <nd ref="6701227993"/>
+  <nd ref="6701227992"/>
+  <nd ref="6701227988"/>
+  <nd ref="6174595190"/>
+  <nd ref="6174595189"/>
+  <nd ref="6174595188"/>
+  <nd ref="6701227987"/>
+  <nd ref="6174595187"/>
+  <nd ref="6174595186"/>
+  <nd ref="6701227986"/>
+  <nd ref="6174595185"/>
+  <nd ref="6174577784"/>
+  <nd ref="6174577783"/>
+  <nd ref="6174577782"/>
+  <nd ref="6174577781"/>
+  <nd ref="6174577780"/>
+  <nd ref="6174577779"/>
+  <nd ref="6174577778"/>
+  <nd ref="6174595219"/>
+  <nd ref="6172852487"/>
+  <nd ref="6701161974"/>
+  <nd ref="6701161977"/>
+  <nd ref="6701161976"/>
+  <nd ref="6701161975"/>
+  <nd ref="6701161972"/>
+  <nd ref="6172852486"/>
+  <nd ref="6701161970"/>
+  <nd ref="6701161969"/>
+  <nd ref="6172852485"/>
+  <nd ref="6701161967"/>
+  <nd ref="6172852484"/>
+  <nd ref="6701161961"/>
+  <nd ref="6701161962"/>
+  <nd ref="6172852483"/>
+  <nd ref="6172852482"/>
+  <nd ref="6172852481"/>
+  <nd ref="6701143274"/>
+  <nd ref="6172852480"/>
+  <nd ref="6172852479"/>
+  <nd ref="6701143273"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659491010" visible="true" version="14">
+  <nd ref="11518776452"/>
+  <nd ref="6174595204"/>
+  <nd ref="6174595203"/>
+  <nd ref="6174595202"/>
+  <nd ref="6174595200"/>
+  <nd ref="6701228003"/>
+  <nd ref="12075005910"/>
+  <nd ref="9372690016"/>
+  <nd ref="6174595198"/>
+  <nd ref="6701227999"/>
+  <nd ref="6701228000"/>
+  <nd ref="6701228001"/>
+  <nd ref="9040044471"/>
+  <nd ref="6174595197"/>
+  <nd ref="11518783069"/>
+  <nd ref="6701228002"/>
+  <nd ref="6174595196"/>
+  <nd ref="11518776449"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659491012" visible="true" version="15">
+  <nd ref="11518776464"/>
+  <nd ref="6174595272"/>
+  <nd ref="6701228012"/>
+  <nd ref="6174595271"/>
+  <nd ref="6701228013"/>
+  <nd ref="6174595270"/>
+  <nd ref="6701228014"/>
+  <nd ref="6174595269"/>
+  <nd ref="6174595268"/>
+  <nd ref="6701228016"/>
+  <nd ref="6174595267"/>
+  <nd ref="6174595266"/>
+  <nd ref="6174595265"/>
+  <nd ref="6701228017"/>
+  <nd ref="6174595264"/>
+  <nd ref="6174595263"/>
+  <nd ref="6174595262"/>
+  <nd ref="6701228018"/>
+  <nd ref="6174595261"/>
+  <nd ref="6174595260"/>
+  <nd ref="6701228019"/>
+  <nd ref="6174595259"/>
+  <nd ref="6174595258"/>
+  <nd ref="6174595257"/>
+  <nd ref="6174595256"/>
+  <nd ref="6174595255"/>
+  <nd ref="6174595254"/>
+  <nd ref="6174595218"/>
+  <nd ref="6174595217"/>
+  <nd ref="6701228010"/>
+  <nd ref="6174595215"/>
+  <nd ref="11518776467"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659533252" visible="true" version="20">
+  <nd ref="11518776461"/>
+  <nd ref="6175031222"/>
+  <nd ref="6702032411"/>
+  <nd ref="6702032410"/>
+  <nd ref="6702032409"/>
+  <nd ref="6175031220"/>
+  <nd ref="6175031219"/>
+  <nd ref="6175031218"/>
+  <nd ref="6175031217"/>
+  <nd ref="11523738875"/>
+  <nd ref="11523706530"/>
+  <nd ref="6702032407"/>
+  <nd ref="10069883333"/>
+  <nd ref="6175031216"/>
+  <nd ref="6175031215"/>
+  <nd ref="6175031214"/>
+  <nd ref="6702032405"/>
+  <nd ref="6175031213"/>
+  <nd ref="6175031212"/>
+  <nd ref="11443032584"/>
+  <nd ref="6175031211"/>
+  <nd ref="6175031210"/>
+  <nd ref="6175031209"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659541191" visible="true" version="13">
+  <nd ref="6172852468"/>
+  <nd ref="6701122735"/>
+  <nd ref="6701122734"/>
+  <nd ref="6175107841"/>
+  <nd ref="6175107842"/>
+  <nd ref="6701122733"/>
+  <nd ref="6701122732"/>
+  <nd ref="6175107843"/>
+  <nd ref="6701122731"/>
+  <nd ref="6701122730"/>
+  <nd ref="6701122729"/>
+  <nd ref="6701122728"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="tunnel" v="yes"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659541194" visible="true" version="8">
+  <nd ref="11368202755"/>
+  <nd ref="6594058351"/>
+  <nd ref="6433622487"/>
+  <nd ref="11368202756"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="10"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659541195" visible="true" version="10">
+  <nd ref="6175107870"/>
+  <nd ref="11368202759"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659541202" visible="true" version="15">
+  <nd ref="6175108291"/>
+  <nd ref="6696064337"/>
+  <nd ref="6696064336"/>
+  <nd ref="6175108292"/>
+  <nd ref="6696064335"/>
+  <nd ref="6696064334"/>
+  <nd ref="6696064333"/>
+  <nd ref="6696064332"/>
+  <nd ref="6175108293"/>
+  <nd ref="6175108294"/>
+  <nd ref="6175108295"/>
+  <nd ref="6696064331"/>
+  <nd ref="6175108296"/>
+  <nd ref="6696064330"/>
+  <nd ref="6696064329"/>
+  <nd ref="6696064328"/>
+  <nd ref="6175108297"/>
+  <nd ref="6696064312"/>
+  <nd ref="10213814583"/>
+  <nd ref="6175108298"/>
+  <nd ref="6696064308"/>
+  <nd ref="7765357596"/>
+  <nd ref="6696064310"/>
+  <nd ref="11374642944"/>
+  <nd ref="11374642943"/>
+  <nd ref="6737894756"/>
+  <nd ref="6175108299"/>
+  <nd ref="6696044304"/>
+  <nd ref="6696044303"/>
+  <nd ref="6696044317"/>
+  <nd ref="6737894761"/>
+  <nd ref="6696044308"/>
+  <nd ref="6175108300"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659549701" visible="true" version="16">
+  <nd ref="6696088367"/>
+  <nd ref="6946691818"/>
+  <nd ref="11295240768"/>
+  <nd ref="6175181636"/>
+  <nd ref="6696088365"/>
+  <nd ref="6175181635"/>
+  <nd ref="6914569338"/>
+  <nd ref="11295240767"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="659549703" visible="true" version="19">
+  <nd ref="6175181677"/>
+  <nd ref="6449043871"/>
+  <nd ref="6696398803"/>
+  <nd ref="6696398804"/>
+  <nd ref="6696398805"/>
+  <nd ref="6696398807"/>
+  <nd ref="6696398806"/>
+  <nd ref="11308797195"/>
+  <nd ref="7094901685"/>
+  <nd ref="6696390830"/>
+  <nd ref="6175181671"/>
+  <nd ref="6175181670"/>
+  <nd ref="6696390831"/>
+  <nd ref="7094883583"/>
+  <nd ref="6696390833"/>
+  <nd ref="6696390832"/>
+  <nd ref="6486015166"/>
+  <nd ref="6175181669"/>
+  <nd ref="6696390834"/>
+  <nd ref="6175181668"/>
+  <nd ref="6449044001"/>
+  <nd ref="6175181667"/>
+  <nd ref="6175181666"/>
+  <nd ref="6696390835"/>
+  <nd ref="6175181665"/>
+  <nd ref="6175181664"/>
+  <nd ref="6175181663"/>
+  <nd ref="6175181662"/>
+  <nd ref="6696390836"/>
+  <nd ref="11581212978"/>
+  <nd ref="6696390837"/>
+  <nd ref="6486015162"/>
+  <nd ref="6175181661"/>
+  <nd ref="6486015171"/>
+  <nd ref="6696390838"/>
+  <nd ref="6696390839"/>
+  <nd ref="6175181660"/>
+  <nd ref="6486015168"/>
+  <nd ref="6696390840"/>
+  <nd ref="6175181657"/>
+  <tag k="bicycle" v="permissive"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="663678980" visible="true" version="11">
+  <nd ref="6175181653"/>
+  <nd ref="6696390853"/>
+  <nd ref="6696390852"/>
+  <nd ref="6212011379"/>
+  <nd ref="6696390851"/>
+  <nd ref="6696390850"/>
+  <nd ref="6696390849"/>
+  <nd ref="6696390848"/>
+  <nd ref="6212011380"/>
+  <nd ref="6696390847"/>
+  <nd ref="6696390846"/>
+  <nd ref="6212011381"/>
+  <nd ref="6696390802"/>
+  <nd ref="6212011382"/>
+  <nd ref="6696390801"/>
+  <nd ref="6175181643"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="663678983" visible="true" version="10">
+  <nd ref="6175181634"/>
+  <nd ref="6696088351"/>
+  <nd ref="6212011788"/>
+  <nd ref="6696088350"/>
+  <nd ref="6212011789"/>
+  <nd ref="6696088349"/>
+  <nd ref="6696088348"/>
+  <nd ref="6212011790"/>
+  <nd ref="6696088347"/>
+  <nd ref="6696088346"/>
+  <nd ref="6212011791"/>
+  <nd ref="6696088345"/>
+  <nd ref="6696088344"/>
+  <nd ref="6696088343"/>
+  <nd ref="6212011792"/>
+  <nd ref="6212011793"/>
+  <nd ref="6212011795"/>
+  <nd ref="6696088342"/>
+  <nd ref="6696088341"/>
+  <nd ref="6696088332"/>
+  <nd ref="6212011796"/>
+  <nd ref="6696088331"/>
+  <nd ref="6696088330"/>
+  <nd ref="6212011797"/>
+  <nd ref="6212011798"/>
+  <nd ref="6212011799"/>
+  <nd ref="6696088329"/>
+  <nd ref="6696088328"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="692558977" visible="true" version="16">
+  <nd ref="6501792585"/>
+  <nd ref="11250684386"/>
+  <nd ref="6687075050"/>
+  <nd ref="6594385348"/>
+  <nd ref="6594385346"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="700774594" visible="true" version="43">
+  <nd ref="6585559400"/>
+  <nd ref="6696007653"/>
+  <nd ref="6696007651"/>
+  <nd ref="6696007648"/>
+  <nd ref="6696007647"/>
+  <nd ref="9357192949"/>
+  <nd ref="6696007645"/>
+  <nd ref="6696007641"/>
+  <nd ref="6696007640"/>
+  <nd ref="6581009165"/>
+  <nd ref="6594415690"/>
+  <nd ref="6694044669"/>
+  <nd ref="6594385377"/>
+  <nd ref="6694044672"/>
+  <nd ref="6694044673"/>
+  <nd ref="6581009164"/>
+  <nd ref="6581009163"/>
+  <nd ref="6585559395"/>
+  <nd ref="6581009162"/>
+  <nd ref="11256964918"/>
+  <nd ref="11256964908"/>
+  <nd ref="11766000684"/>
+  <nd ref="6594385366"/>
+  <nd ref="11750079537"/>
+  <nd ref="11256964912"/>
+  <nd ref="6581009160"/>
+  <nd ref="6766449273"/>
+  <nd ref="6581009159"/>
+  <nd ref="6694044667"/>
+  <nd ref="6581009158"/>
+  <nd ref="6694044666"/>
+  <nd ref="6694044663"/>
+  <nd ref="6581009157"/>
+  <nd ref="11257064610"/>
+  <nd ref="6936407760"/>
+  <nd ref="11750014783"/>
+  <nd ref="6581009156"/>
+  <nd ref="6594385361"/>
+  <nd ref="11750014781"/>
+  <nd ref="6694044654"/>
+  <nd ref="6694044655"/>
+  <nd ref="6694044656"/>
+  <nd ref="6694044653"/>
+  <nd ref="6694044652"/>
+  <nd ref="6581009154"/>
+  <nd ref="10554083504"/>
+  <nd ref="7125451289"/>
+  <nd ref="6594385319"/>
+  <nd ref="6581009152"/>
+  <nd ref="6581009151"/>
+  <nd ref="11508205638"/>
+  <nd ref="11508205633"/>
+  <nd ref="6946325368"/>
+  <nd ref="11508205634"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="701214526" visible="true" version="18">
+  <nd ref="6696007665"/>
+  <nd ref="6581009170"/>
+  <nd ref="11254701862"/>
+  <nd ref="10223445849"/>
+  <nd ref="11786803611"/>
+  <nd ref="6594415709"/>
+  <nd ref="6594415695"/>
+  <nd ref="11786803609"/>
+  <nd ref="8093932462"/>
+  <nd ref="6696007663"/>
+  <nd ref="6935922359"/>
+  <nd ref="6696007661"/>
+  <nd ref="6696007660"/>
+  <nd ref="6696007659"/>
+  <nd ref="6696007658"/>
+  <nd ref="6581009168"/>
+  <nd ref="6694056181"/>
+  <nd ref="6694056180"/>
+  <nd ref="6694056179"/>
+  <nd ref="6694056178"/>
+  <nd ref="6694056150"/>
+  <nd ref="6694056149"/>
+  <nd ref="6694056148"/>
+  <nd ref="6694056147"/>
+  <nd ref="6585559405"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="maxspeed:source" v="sign"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="701216855" visible="true" version="14">
+  <nd ref="6585559391"/>
+  <nd ref="6946325356"/>
+  <nd ref="6585559390"/>
+  <nd ref="6946325360"/>
+  <nd ref="6928892322"/>
+  <nd ref="6928892321"/>
+  <nd ref="6946325377"/>
+  <nd ref="6585559391"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="gtfs:stop_id" v="2000455"/>
+  <tag k="level" v="0"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Wynyard Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="701216857" visible="true" version="14">
+  <nd ref="6585559397"/>
+  <nd ref="6946456179"/>
+  <nd ref="6585559396"/>
+  <nd ref="6946457386"/>
+  <nd ref="6928886472"/>
+  <nd ref="6928886471"/>
+  <nd ref="6946457388"/>
+  <nd ref="6585559397"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="2000457"/>
+  <tag k="level" v="0"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="QVB Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="wheelchair" v="yes"/>
+ </way>
+ <way id="701216859" visible="true" version="17">
+  <nd ref="6594415691"/>
+  <nd ref="11813530297"/>
+  <nd ref="6946505818"/>
+  <nd ref="11374775248"/>
+  <nd ref="11508205641"/>
+  <nd ref="6581009094"/>
+  <nd ref="6585559400"/>
+  <tag k="electrified" v="contact_line;ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="maxspeed:backward" v="20"/>
+  <tag k="maxspeed:forward" v="30"/>
+  <tag k="maxspeed:source" v="sign"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="701216861" visible="true" version="15">
+  <nd ref="6585559404"/>
+  <nd ref="6946505809"/>
+  <nd ref="6585559403"/>
+  <nd ref="6946505812"/>
+  <nd ref="6928846252"/>
+  <nd ref="6928846251"/>
+  <nd ref="6946505821"/>
+  <nd ref="6585559404"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="2000459"/>
+  <tag k="level" v="0"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Town Hall Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="701216862" visible="true" version="13">
+  <nd ref="6694056138"/>
+  <nd ref="6694056137"/>
+  <nd ref="6694056136"/>
+  <nd ref="6581009167"/>
+  <nd ref="6694056135"/>
+  <nd ref="6694056134"/>
+  <nd ref="6694056132"/>
+  <nd ref="6694056129"/>
+  <nd ref="6694056133"/>
+  <nd ref="6694056130"/>
+  <nd ref="6694056131"/>
+  <nd ref="6694056128"/>
+  <nd ref="6594415691"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="maxspeed:backward" v="20"/>
+  <tag k="maxspeed:forward" v="30"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="701216864" visible="true" version="9">
+  <nd ref="6175108288"/>
+  <nd ref="6696064345"/>
+  <nd ref="6598301008"/>
+  <nd ref="12854891990"/>
+  <nd ref="6839463779"/>
+  <nd ref="6581012789"/>
+  <nd ref="6175108290"/>
+  <nd ref="6696064341"/>
+  <nd ref="6696064340"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="702177271" visible="true" version="6">
+  <nd ref="6175107854"/>
+  <nd ref="11368202755"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="702219814" visible="true" version="14">
+  <nd ref="6594385324"/>
+  <nd ref="6594385323"/>
+  <nd ref="6929339069"/>
+  <nd ref="6929339068"/>
+  <nd ref="6929090426"/>
+  <nd ref="6929090425"/>
+  <nd ref="6594385324"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="gtfs:stop_id" v="2000453"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Bridge Street Light Rail"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="wheelchair" v="yes"/>
+ </way>
+ <way id="702219818" visible="true" version="13">
+  <nd ref="6594385346"/>
+  <nd ref="10062990146"/>
+  <nd ref="11374775254"/>
+  <nd ref="11374775245"/>
+  <nd ref="11374775253"/>
+  <nd ref="11374775246"/>
+  <nd ref="7053939943"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="702219824" visible="true" version="15">
+  <nd ref="6946336272"/>
+  <nd ref="6929098735"/>
+  <nd ref="6929098736"/>
+  <nd ref="6929098737"/>
+  <nd ref="6929098738"/>
+  <nd ref="6929098739"/>
+  <nd ref="11508205597"/>
+  <nd ref="6929098740"/>
+  <nd ref="6946336271"/>
+  <nd ref="6946336272"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="departures_board" v="realtime"/>
+  <tag k="gtfs:parent_station" v="200020"/>
+  <tag k="gtfs:stop_code" v="2000449"/>
+  <tag k="gtfs:stop_id" v="2000449"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="2"/>
+  <tag k="name" v="Circular Quay Light Rail"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="704452866" visible="true" version="19">
+  <nd ref="6615755498"/>
+  <nd ref="6993877458"/>
+  <nd ref="6946691823"/>
+  <nd ref="12019993827"/>
+  <nd ref="6615755499"/>
+  <nd ref="6615755498"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="gtfs:stop_id" v="2000447"/>
+  <tag k="level" v="0"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Central Chalmers Street Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="1"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="712931269" visible="true" version="11">
+  <nd ref="6175107847"/>
+  <nd ref="6175107848"/>
+  <nd ref="6701122718"/>
+  <nd ref="6701122717"/>
+  <nd ref="6701122716"/>
+  <nd ref="6701122715"/>
+  <nd ref="6175107849"/>
+  <nd ref="6175107850"/>
+  <nd ref="6701122709"/>
+  <nd ref="6701122708"/>
+  <nd ref="6701122707"/>
+  <nd ref="6701122706"/>
+  <nd ref="6175107851"/>
+  <nd ref="6701122705"/>
+  <nd ref="6701122699"/>
+  <nd ref="6175107852"/>
+  <nd ref="6175107853"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="tunnel" v="yes"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="713179814" visible="true" version="14">
+  <nd ref="11518783100"/>
+  <nd ref="11268689312"/>
+  <nd ref="6172852454"/>
+  <nd ref="6172852455"/>
+  <nd ref="6172852456"/>
+  <nd ref="6172852457"/>
+  <nd ref="3388708291"/>
+  <nd ref="11368202953"/>
+  <nd ref="11368202924"/>
+  <nd ref="11368202957"/>
+  <nd ref="6701122766"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="738372864" visible="true" version="14">
+  <nd ref="6914021342"/>
+  <nd ref="6914021332"/>
+  <nd ref="11900247275"/>
+  <nd ref="6914021358"/>
+  <nd ref="8484431373"/>
+  <nd ref="6914021359"/>
+  <nd ref="6914021338"/>
+  <nd ref="6914021342"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bicycle" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="departures_board" v="realtime"/>
+  <tag k="description" v="Northern end has level crossing to fox studious and overpass crossing Anzac Parade. Elevation: On Grade (platform half a meter above ground level)"/>
+  <tag k="foot" v="yes"/>
+  <tag k="gtfs:stop_id" v="2021101"/>
+  <tag k="horse" v="no"/>
+  <tag k="indoor" v="no"/>
+  <tag k="level" v="0"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="motor_vehicle" v="no"/>
+  <tag k="name" v="Moore Park Light Rail"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="operator" v="Transdev"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="1"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="local knowledge"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="surface" v="concrete"/>
+  <tag k="tactile_paving" v="yes"/>
+  <tag k="wheelchair" v="yes"/>
+ </way>
+ <way id="738409864" visible="true" version="11">
+  <nd ref="6914474503"/>
+  <nd ref="6914445965"/>
+  <nd ref="6914474502"/>
+  <nd ref="6914474501"/>
+  <nd ref="6914445974"/>
+  <nd ref="6914474500"/>
+  <nd ref="6914474503"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="2010109"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Surry Hills Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="739706578" visible="true" version="8">
+  <nd ref="6926037447"/>
+  <nd ref="6926037429"/>
+  <nd ref="6926037446"/>
+  <nd ref="6926037445"/>
+  <nd ref="6926037428"/>
+  <nd ref="6926037444"/>
+  <nd ref="6926037447"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="gtfs:stop_id" v="2000446"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Haymarket Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="739711386" visible="true" version="12">
+  <nd ref="6926074459"/>
+  <nd ref="6926074458"/>
+  <nd ref="6926074454"/>
+  <nd ref="6926074453"/>
+  <nd ref="6926074459"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="no"/>
+  <tag k="gtfs:stop_id" v="2000443"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Chinatown Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="source:geometry" v="TfNSW Data Services Team"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="740842633" visible="true" version="7">
+  <nd ref="6696007675"/>
+  <nd ref="6696007674"/>
+  <nd ref="6696007673"/>
+  <nd ref="6696007672"/>
+  <nd ref="6696007666"/>
+  <nd ref="11254699876"/>
+  <nd ref="6696007668"/>
+  <nd ref="6696007669"/>
+  <nd ref="6594415711"/>
+  <nd ref="11791043127"/>
+  <nd ref="10217195163"/>
+  <nd ref="6696007665"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="740842636" visible="true" version="4">
+  <nd ref="6175108300"/>
+  <nd ref="6696044301"/>
+  <nd ref="6696044300"/>
+  <nd ref="6696044299"/>
+  <nd ref="6696044298"/>
+  <nd ref="6839485003"/>
+  <nd ref="6581009172"/>
+  <nd ref="6696044293"/>
+  <nd ref="6696044291"/>
+  <nd ref="6581009096"/>
+  <nd ref="6696044289"/>
+  <nd ref="6696044288"/>
+  <nd ref="6696044285"/>
+  <nd ref="6696007683"/>
+  <nd ref="6927027604"/>
+  <nd ref="6696007681"/>
+  <nd ref="6696007680"/>
+  <nd ref="6696007675"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="809887964" visible="true" version="4">
+  <nd ref="6175107871"/>
+  <nd ref="6433622490"/>
+  <nd ref="6594058347"/>
+  <nd ref="6175181685"/>
+  <nd ref="6696398828"/>
+  <nd ref="6696398827"/>
+  <nd ref="6696398825"/>
+  <nd ref="6696398822"/>
+  <nd ref="6696398821"/>
+  <nd ref="6175181684"/>
+  <nd ref="13245477755"/>
+  <nd ref="6594058329"/>
+  <nd ref="6449043875"/>
+  <nd ref="6175181683"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="822287354" visible="true" version="12">
+  <nd ref="7881047670"/>
+  <nd ref="7677882187"/>
+  <nd ref="11536065029"/>
+  <nd ref="11536065033"/>
+  <nd ref="11536065028"/>
+  <nd ref="7881047670"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="departures_board" v="realtime"/>
+  <tag k="gtfs:stop_id" v="203353"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="ES Marks Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="822292589" visible="true" version="9">
+  <nd ref="7881056800"/>
+  <nd ref="7677850964"/>
+  <nd ref="7677850965"/>
+  <nd ref="7881056801"/>
+  <nd ref="7881056800"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="203357"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="UNSW Anzac Parade Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="822364732" visible="true" version="10">
+  <nd ref="7881080689"/>
+  <nd ref="7678533177"/>
+  <nd ref="7678533178"/>
+  <nd ref="7881080687"/>
+  <nd ref="7881080689"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="203355"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Kensington Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="822366744" visible="true" version="10">
+  <nd ref="7678563745"/>
+  <nd ref="11370476762"/>
+  <nd ref="7678563783"/>
+  <nd ref="11370476761"/>
+  <nd ref="11370476758"/>
+  <nd ref="7678563746"/>
+  <nd ref="7678563747"/>
+  <nd ref="11370476706"/>
+  <nd ref="7678563761"/>
+  <nd ref="11370476686"/>
+  <nd ref="7678563748"/>
+  <nd ref="11370467757"/>
+  <nd ref="11370467758"/>
+  <nd ref="11370467756"/>
+  <nd ref="11370467755"/>
+  <nd ref="7678563745"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="203289"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Juniors Kingsford Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="1;A"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="822368373" visible="true" version="8">
+  <nd ref="7678563397"/>
+  <nd ref="7678563398"/>
+  <nd ref="7678563399"/>
+  <nd ref="7678563408"/>
+  <nd ref="7678563397"/>
+  <tag k="area" v="yes"/>
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="gtfs:stop_id" v="203286"/>
+  <tag k="light_rail" v="yes"/>
+  <tag k="lit" v="yes"/>
+  <tag k="local_ref" v="1"/>
+  <tag k="name" v="Kingsford Light Rail"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="railway" v="platform"/>
+  <tag k="ref" v="2"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="yes"/>
+ </way>
+ <way id="930479075" visible="true" version="4">
+  <nd ref="6175181683"/>
+  <nd ref="6486015160"/>
+  <nd ref="6696398820"/>
+  <nd ref="6449043997"/>
+  <nd ref="6696398818"/>
+  <nd ref="6175181681"/>
+  <nd ref="6696398811"/>
+  <nd ref="6696398810"/>
+  <nd ref="6449043870"/>
+  <nd ref="6175181680"/>
+  <nd ref="6696398809"/>
+  <nd ref="6175181679"/>
+  <nd ref="6696398808"/>
+  <nd ref="11308797188"/>
+  <nd ref="11308797185"/>
+  <nd ref="6175181678"/>
+  <nd ref="6175181677"/>
+  <tag k="bicycle" v="permissive"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1011170381" visible="true" version="6">
+  <nd ref="6696064346"/>
+  <nd ref="6212011809"/>
+  <nd ref="11258849176"/>
+  <nd ref="6175108288"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1011170382" visible="true" version="6">
+  <nd ref="9329042141"/>
+  <nd ref="6696064348"/>
+  <nd ref="6696064347"/>
+  <nd ref="11508205645"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1011170391" visible="true" version="6">
+  <nd ref="6212011803"/>
+  <nd ref="6212011804"/>
+  <nd ref="6212011805"/>
+  <nd ref="6212011806"/>
+  <nd ref="6212011807"/>
+  <nd ref="6212011808"/>
+  <nd ref="9329042141"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1011170392" visible="true" version="4">
+  <nd ref="6696088328"/>
+  <nd ref="6696088327"/>
+  <nd ref="6696088326"/>
+  <nd ref="6696088325"/>
+  <nd ref="6696088324"/>
+  <nd ref="6696088323"/>
+  <nd ref="6212011800"/>
+  <nd ref="6212011801"/>
+  <tag k="covered" v="yes"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1086207081" visible="true" version="3">
+  <nd ref="6701122728"/>
+  <nd ref="6175107845"/>
+  <nd ref="6175107846"/>
+  <nd ref="6175107847"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="tunnel" v="yes"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1086207083" visible="true" version="4">
+  <nd ref="9952606463"/>
+  <nd ref="6175107854"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="tunnel" v="yes"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1086207084" visible="true" version="9">
+  <nd ref="6701122736"/>
+  <nd ref="11518776443"/>
+  <nd ref="6172852465"/>
+  <nd ref="6172852466"/>
+  <nd ref="11971966101"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1093059585" visible="true" version="5">
+  <nd ref="6585559405"/>
+  <nd ref="6694056173"/>
+  <nd ref="6694056138"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1105426652" visible="true" version="5">
+  <nd ref="6696088371"/>
+  <nd ref="6696088368"/>
+  <nd ref="6696088367"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1105426653" visible="true" version="4">
+  <nd ref="6696088361"/>
+  <nd ref="6175181634"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1225858505" visible="true" version="4">
+  <nd ref="11518783070"/>
+  <nd ref="6172852445"/>
+  <nd ref="6172852446"/>
+  <nd ref="6172852447"/>
+  <nd ref="6172852448"/>
+  <nd ref="6172852449"/>
+  <nd ref="6701143216"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1225858507" visible="true" version="4">
+  <nd ref="11368202989"/>
+  <nd ref="11368202954"/>
+  <nd ref="11368202955"/>
+  <nd ref="6172852461"/>
+  <nd ref="6701122773"/>
+  <nd ref="11368202987"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1226649565" visible="true" version="4">
+  <nd ref="11295240767"/>
+  <nd ref="6946691828"/>
+  <nd ref="6696088361"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809367" visible="true" version="4">
+  <nd ref="6611427572"/>
+  <nd ref="10228258049"/>
+  <nd ref="6581009137"/>
+  <nd ref="6611427571"/>
+  <nd ref="6611427573"/>
+  <nd ref="6581009136"/>
+  <nd ref="10185681007"/>
+  <nd ref="6611427567"/>
+  <nd ref="6611427568"/>
+  <nd ref="10185681004"/>
+  <nd ref="6501792585"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809370" visible="true" version="5">
+  <nd ref="11508205636"/>
+  <nd ref="6687075060"/>
+  <nd ref="6581009138"/>
+  <nd ref="6687075056"/>
+  <nd ref="6611427572"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809371" visible="true" version="6">
+  <nd ref="11508205635"/>
+  <nd ref="6694044636"/>
+  <nd ref="6694044635"/>
+  <nd ref="6694044616"/>
+  <nd ref="6694044615"/>
+  <nd ref="6581009143"/>
+  <nd ref="6581009142"/>
+  <nd ref="6694044612"/>
+  <nd ref="6694044611"/>
+  <nd ref="6694044610"/>
+  <nd ref="6694044609"/>
+  <nd ref="6581009141"/>
+  <nd ref="6594385329"/>
+  <nd ref="6581009140"/>
+  <nd ref="11376989533"/>
+  <nd ref="11508205636"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809372" visible="true" version="4">
+  <nd ref="11508205634"/>
+  <nd ref="10554083502"/>
+  <nd ref="6766487586"/>
+  <nd ref="6766487594"/>
+  <nd ref="6581009145"/>
+  <nd ref="6927086297"/>
+  <nd ref="11508205646"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed:backward" v="25"/>
+  <tag k="maxspeed:forward" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809377" visible="true" version="3">
+  <nd ref="6175181657"/>
+  <nd ref="6696390845"/>
+  <nd ref="6175181656"/>
+  <nd ref="6486015170"/>
+  <nd ref="6175181655"/>
+  <nd ref="6696390843"/>
+  <nd ref="6175181654"/>
+  <nd ref="6449043872"/>
+  <nd ref="6696390842"/>
+  <nd ref="6696390841"/>
+  <nd ref="6175181653"/>
+  <tag k="bicycle" v="permissive"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809378" visible="true" version="6">
+  <nd ref="6212011801"/>
+  <nd ref="11254685751"/>
+  <nd ref="6696064351"/>
+  <nd ref="6212011802"/>
+  <nd ref="9329042150"/>
+  <nd ref="6212011803"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809379" visible="true" version="4">
+  <nd ref="11508205645"/>
+  <nd ref="6696064346"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809380" visible="true" version="3">
+  <nd ref="6696064340"/>
+  <nd ref="6696064339"/>
+  <nd ref="6696064338"/>
+  <nd ref="6175108291"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1238809381" visible="true" version="7">
+  <nd ref="11508205646"/>
+  <nd ref="11259015855"/>
+  <nd ref="6766487606"/>
+  <nd ref="11750014773"/>
+  <nd ref="3910190193"/>
+  <nd ref="6581009144"/>
+  <nd ref="10185680976"/>
+  <nd ref="6694044637"/>
+  <nd ref="11508205635"/>
+  <tag k="electrified" v="ground-level_power_supply"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="level" v="0"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="passenger_lines" v="2"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859309" visible="true" version="3">
+  <nd ref="6701122769"/>
+  <nd ref="9385099970"/>
+  <nd ref="6701122768"/>
+  <nd ref="6701122767"/>
+  <nd ref="6172852462"/>
+  <nd ref="6172852463"/>
+  <nd ref="11036404278"/>
+  <nd ref="11368203067"/>
+  <nd ref="6172852464"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859311" visible="true" version="3">
+  <nd ref="6701143273"/>
+  <nd ref="6701143272"/>
+  <nd ref="6172852478"/>
+  <nd ref="6172852477"/>
+  <nd ref="6701143271"/>
+  <nd ref="6172852476"/>
+  <nd ref="6701143270"/>
+  <nd ref="6701143269"/>
+  <nd ref="9385111024"/>
+  <nd ref="6172852475"/>
+  <nd ref="6701143268"/>
+  <nd ref="7676088867"/>
+  <nd ref="6701143267"/>
+  <nd ref="6172852473"/>
+  <nd ref="6701143265"/>
+  <nd ref="6701143264"/>
+  <nd ref="6172852471"/>
+  <nd ref="6172852470"/>
+  <nd ref="6172852469"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859314" visible="true" version="4">
+  <nd ref="11518776449"/>
+  <nd ref="6174595194"/>
+  <nd ref="6174595193"/>
+  <nd ref="7677882194"/>
+  <nd ref="13245393569"/>
+  <nd ref="6174595192"/>
+  <nd ref="6701227994"/>
+  <nd ref="6174595191"/>
+  <nd ref="11518776448"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="maxspeed:advisory" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859322" visible="true" version="3">
+  <nd ref="6618515787"/>
+  <nd ref="6702023192"/>
+  <nd ref="6702023191"/>
+  <nd ref="6618515788"/>
+  <nd ref="6175032122"/>
+  <nd ref="6618515790"/>
+  <nd ref="6618515789"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859324" visible="true" version="4">
+  <nd ref="6618515789"/>
+  <nd ref="12951524880"/>
+  <nd ref="6175031243"/>
+  <nd ref="6175031242"/>
+  <nd ref="6175031241"/>
+  <nd ref="6175031240"/>
+  <nd ref="6702032434"/>
+  <nd ref="6702032433"/>
+  <nd ref="6702032432"/>
+  <nd ref="6702032431"/>
+  <nd ref="6702032430"/>
+  <nd ref="6175031238"/>
+  <nd ref="6175031237"/>
+  <nd ref="6702032425"/>
+  <nd ref="6175031236"/>
+  <nd ref="6702032422"/>
+  <nd ref="6175031235"/>
+  <nd ref="11420032136"/>
+  <nd ref="11420032140"/>
+  <nd ref="6175031234"/>
+  <nd ref="11420032149"/>
+  <nd ref="6702032421"/>
+  <nd ref="7825119139"/>
+  <nd ref="6175031233"/>
+  <nd ref="6175031232"/>
+  <nd ref="6702032420"/>
+  <nd ref="7825119140"/>
+  <nd ref="6175031231"/>
+  <nd ref="6175031230"/>
+  <nd ref="6175031229"/>
+  <nd ref="6175031228"/>
+  <nd ref="11518776460"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859325" visible="true" version="3">
+  <nd ref="11518776460"/>
+  <nd ref="6175031227"/>
+  <nd ref="6702032414"/>
+  <nd ref="6175031226"/>
+  <nd ref="7678563409"/>
+  <nd ref="6175031225"/>
+  <nd ref="11513803368"/>
+  <nd ref="11513803367"/>
+  <nd ref="6175031224"/>
+  <nd ref="11513803344"/>
+  <nd ref="6175031223"/>
+  <nd ref="11518776461"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="maxspeed:advisory" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859326" visible="true" version="4">
+  <nd ref="6175031209"/>
+  <nd ref="6175031208"/>
+  <nd ref="6175031207"/>
+  <nd ref="6175031206"/>
+  <nd ref="6175031205"/>
+  <nd ref="7677850971"/>
+  <nd ref="6175031204"/>
+  <nd ref="13245444302"/>
+  <nd ref="7677850978"/>
+  <nd ref="6702032397"/>
+  <nd ref="6175031203"/>
+  <nd ref="6702032396"/>
+  <nd ref="11518776462"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="maxspeed:advisory" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859327" visible="true" version="3">
+  <nd ref="11518776462"/>
+  <nd ref="6702032395"/>
+  <nd ref="6175031202"/>
+  <nd ref="6702032394"/>
+  <nd ref="6702032393"/>
+  <nd ref="6175031201"/>
+  <nd ref="6175031200"/>
+  <nd ref="6174595283"/>
+  <nd ref="11518482140"/>
+  <nd ref="6702032392"/>
+  <nd ref="6174595282"/>
+  <nd ref="6702032390"/>
+  <nd ref="11518776463"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="50"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859328" visible="true" version="3">
+  <nd ref="11518776463"/>
+  <nd ref="6702032391"/>
+  <nd ref="6702032389"/>
+  <nd ref="6174595280"/>
+  <nd ref="6702032388"/>
+  <nd ref="6174595279"/>
+  <nd ref="6702032387"/>
+  <nd ref="6174595278"/>
+  <nd ref="6174595277"/>
+  <nd ref="6174595276"/>
+  <nd ref="6702032386"/>
+  <nd ref="6702032385"/>
+  <nd ref="6174595275"/>
+  <nd ref="6174595274"/>
+  <nd ref="11308690304"/>
+  <nd ref="9989600609"/>
+  <nd ref="6174595273"/>
+  <nd ref="9989600605"/>
+  <nd ref="11518776464"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859331" visible="true" version="4">
+  <nd ref="11518776468"/>
+  <nd ref="6174595210"/>
+  <nd ref="6701228006"/>
+  <nd ref="6174595208"/>
+  <nd ref="6174595207"/>
+  <nd ref="7678533180"/>
+  <nd ref="11765870392"/>
+  <nd ref="6174595206"/>
+  <nd ref="6174595205"/>
+  <nd ref="11518776452"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="35"/>
+  <tag k="maxspeed:advisory" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859332" visible="true" version="3">
+  <nd ref="11518776467"/>
+  <nd ref="6701228009"/>
+  <nd ref="11245122935"/>
+  <nd ref="6701228008"/>
+  <nd ref="6174595214"/>
+  <nd ref="6174595213"/>
+  <nd ref="6174595212"/>
+  <nd ref="11518776468"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="35"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859333" visible="true" version="3">
+  <nd ref="6172852469"/>
+  <nd ref="9385099974"/>
+  <nd ref="11518783070"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859335" visible="true" version="3">
+  <nd ref="6701143216"/>
+  <nd ref="6172852450"/>
+  <nd ref="6701143215"/>
+  <nd ref="6172852451"/>
+  <nd ref="6701143212"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859360" visible="true" version="3">
+  <nd ref="6701143212"/>
+  <nd ref="11368202988"/>
+  <nd ref="6172852452"/>
+  <nd ref="6172852453"/>
+  <nd ref="11518783100"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859361" visible="true" version="4">
+  <nd ref="11368202987"/>
+  <nd ref="6701122772"/>
+  <nd ref="6701122771"/>
+  <nd ref="6701122770"/>
+  <nd ref="11900247271"/>
+  <nd ref="11518783101"/>
+  <nd ref="6701122769"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859362" visible="true" version="3">
+  <nd ref="11518783102"/>
+  <nd ref="6172852468"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859363" visible="true" version="3">
+  <nd ref="6175107853"/>
+  <nd ref="9952606463"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="-1"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="tunnel" v="yes"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859364" visible="true" version="3">
+  <nd ref="11368202756"/>
+  <nd ref="6175107870"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="20"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1239859365" visible="true" version="3">
+  <nd ref="11368202759"/>
+  <nd ref="6175107871"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1436644375" visible="true" version="2">
+  <nd ref="11971966101"/>
+  <nd ref="11518783102"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1436644376" visible="true" version="2">
+  <nd ref="6172852464"/>
+  <nd ref="6701122736"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="25"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="alternating"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1467903061" visible="true" version="1">
+  <nd ref="6702023193"/>
+  <nd ref="6618515787"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1590343635" visible="true" version="1">
+  <nd ref="6175181643"/>
+  <nd ref="6696390800"/>
+  <nd ref="6175181642"/>
+  <nd ref="6696390799"/>
+  <nd ref="6696390798"/>
+  <nd ref="6175181641"/>
+  <nd ref="6175181640"/>
+  <nd ref="6696390797"/>
+  <nd ref="6175181639"/>
+  <nd ref="6696390796"/>
+  <nd ref="6696390795"/>
+  <nd ref="6696390794"/>
+  <nd ref="6175181638"/>
+  <nd ref="6175181637"/>
+  <nd ref="6696088371"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="maxspeed" v="15"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <way id="1590343637" visible="true" version="1">
+  <nd ref="6701122766"/>
+  <nd ref="9385099971"/>
+  <nd ref="11368202989"/>
+  <tag k="electrified" v="contact_line"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="name" v="CBD and South East Light Rail"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="operator" v="Transdev Sydney Light Rail"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="railway:atc" v="no"/>
+  <tag k="source" v="TfNSW Data Services"/>
+  <tag k="voltage" v="750"/>
+ </way>
+ <relation id="10411681" visible="true" version="27">
+  <member type="node" ref="6702023193" role="stop"/>
+  <member type="way" ref="822366744" role="platform"/>
+  <member type="node" ref="7678563409" role="stop"/>
+  <member type="way" ref="822368373" role="platform"/>
+  <member type="node" ref="7677850971" role="stop"/>
+  <member type="way" ref="822292589" role="platform"/>
+  <member type="node" ref="7678533180" role="stop"/>
+  <member type="way" ref="822364732" role="platform"/>
+  <member type="node" ref="7677882194" role="stop"/>
+  <member type="way" ref="822287354" role="platform"/>
+  <member type="node" ref="6172852461" role="stop"/>
+  <member type="way" ref="738372864" role="platform"/>
+  <member type="node" ref="6175181671" role="stop"/>
+  <member type="way" ref="738409864" role="platform"/>
+  <member type="node" ref="6914569338" role="stop"/>
+  <member type="way" ref="704452866" role="platform"/>
+  <member type="node" ref="6581012789" role="stop"/>
+  <member type="way" ref="739706578" role="platform"/>
+  <member type="node" ref="6581009096" role="stop"/>
+  <member type="way" ref="739711386" role="platform"/>
+  <member type="node" ref="6581009094" role="stop"/>
+  <member type="way" ref="701216861" role="platform"/>
+  <member type="node" ref="6585559395" role="stop"/>
+  <member type="way" ref="701216857" role="platform"/>
+  <member type="node" ref="6581009151" role="stop"/>
+  <member type="way" ref="701216855" role="platform"/>
+  <member type="node" ref="6927086297" role="stop"/>
+  <member type="way" ref="702219814" role="platform"/>
+  <member type="node" ref="7053939943" role="stop"/>
+  <member type="way" ref="702219824" role="platform"/>
+  <member type="way" ref="1467903061" role=""/>
+  <member type="way" ref="1239859322" role=""/>
+  <member type="way" ref="1239859324" role=""/>
+  <member type="way" ref="1239859325" role=""/>
+  <member type="way" ref="659533252" role=""/>
+  <member type="way" ref="1239859326" role=""/>
+  <member type="way" ref="1239859327" role=""/>
+  <member type="way" ref="1239859328" role=""/>
+  <member type="way" ref="659491012" role=""/>
+  <member type="way" ref="1239859332" role=""/>
+  <member type="way" ref="1239859331" role=""/>
+  <member type="way" ref="659491010" role=""/>
+  <member type="way" ref="1239859314" role=""/>
+  <member type="way" ref="659304337" role=""/>
+  <member type="way" ref="1239859311" role=""/>
+  <member type="way" ref="1239859333" role=""/>
+  <member type="way" ref="1225858505" role=""/>
+  <member type="way" ref="1239859335" role=""/>
+  <member type="way" ref="1239859360" role=""/>
+  <member type="way" ref="713179814" role=""/>
+  <member type="way" ref="1590343637" role=""/>
+  <member type="way" ref="1225858507" role=""/>
+  <member type="way" ref="1239859361" role=""/>
+  <member type="way" ref="1239859309" role=""/>
+  <member type="way" ref="1436644376" role=""/>
+  <member type="way" ref="1086207084" role=""/>
+  <member type="way" ref="1436644375" role=""/>
+  <member type="way" ref="1239859362" role=""/>
+  <member type="way" ref="659541191" role=""/>
+  <member type="way" ref="1086207081" role=""/>
+  <member type="way" ref="712931269" role=""/>
+  <member type="way" ref="1239859363" role=""/>
+  <member type="way" ref="1086207083" role=""/>
+  <member type="way" ref="702177271" role=""/>
+  <member type="way" ref="659541194" role=""/>
+  <member type="way" ref="1239859364" role=""/>
+  <member type="way" ref="659541195" role=""/>
+  <member type="way" ref="1239859365" role=""/>
+  <member type="way" ref="809887964" role=""/>
+  <member type="way" ref="930479075" role=""/>
+  <member type="way" ref="659549703" role=""/>
+  <member type="way" ref="1238809377" role=""/>
+  <member type="way" ref="663678980" role=""/>
+  <member type="way" ref="1590343635" role=""/>
+  <member type="way" ref="1105426652" role=""/>
+  <member type="way" ref="659549701" role=""/>
+  <member type="way" ref="1226649565" role=""/>
+  <member type="way" ref="1105426653" role=""/>
+  <member type="way" ref="663678983" role=""/>
+  <member type="way" ref="1011170392" role=""/>
+  <member type="way" ref="1238809378" role=""/>
+  <member type="way" ref="1011170391" role=""/>
+  <member type="way" ref="1011170382" role=""/>
+  <member type="way" ref="1238809379" role=""/>
+  <member type="way" ref="1011170381" role=""/>
+  <member type="way" ref="701216864" role=""/>
+  <member type="way" ref="1238809380" role=""/>
+  <member type="way" ref="659541202" role=""/>
+  <member type="way" ref="740842636" role=""/>
+  <member type="way" ref="740842633" role=""/>
+  <member type="way" ref="701214526" role=""/>
+  <member type="way" ref="1093059585" role=""/>
+  <member type="way" ref="701216862" role=""/>
+  <member type="way" ref="701216859" role=""/>
+  <member type="way" ref="700774594" role=""/>
+  <member type="way" ref="1238809372" role=""/>
+  <member type="way" ref="1238809381" role=""/>
+  <member type="way" ref="1238809371" role=""/>
+  <member type="way" ref="1238809370" role=""/>
+  <member type="way" ref="1238809367" role=""/>
+  <member type="way" ref="692558977" role=""/>
+  <member type="way" ref="702219818" role=""/>
+  <tag k="alt_name" v="CBD and South East Light Rail"/>
+  <tag k="bicycle" v="yes"/>
+  <tag k="colour" v="#781140"/>
+  <tag k="colour:text" v="#FFFFFF"/>
+  <tag k="from" v="Juniors Kingsford"/>
+  <tag k="gtfs:feed" v="AU-NSW-TfNSW"/>
+  <tag k="gtfs:route_id" v="78-L3-sj2-1"/>
+  <tag k="gtfs:shape_id" v="78-L3-sj2-1.4.R"/>
+  <tag k="gtfs:trip_id:sample" v="47321-60019:1000"/>
+  <tag k="name" v="Kingsford Line"/>
+  <tag k="network" v="Sydney Light Rail"/>
+  <tag k="network:wikidata" v="Q771666"/>
+  <tag k="opening_date" v="2020"/>
+  <tag k="operator" v="Transdev Sydney"/>
+  <tag k="operator:wikidata" v="Q19800015"/>
+  <tag k="owner" v="Transport for NSW"/>
+  <tag k="owner:wikidata" v="Q7834923"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="L3"/>
+  <tag k="route" v="light_rail"/>
+  <tag k="to" v="Circular Quay"/>
+  <tag k="type" v="route"/>
+  <tag k="wikidata" v="Q112246079"/>
+ </relation>
+</osm>

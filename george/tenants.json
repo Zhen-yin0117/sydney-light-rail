@@ -1,0 +1,1408 @@
+[
+ {
+  "z": -790.2,
+  "side": "E",
+  "style": "pub",
+  "view": "-",
+  "title": "Metropolitan Hotel",
+  "ref": "n3060104186"
+ },
+ {
+  "z": -761.2,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "ESTABLISHMENT",
+  "ref": "n4305154594"
+ },
+ {
+  "z": -731.8,
+  "side": "E",
+  "style": "dark",
+  "view": "-",
+  "title": "Mantra",
+  "ref": "w387786462"
+ },
+ {
+  "z": -679.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "AUSTRALIA SQUARE",
+  "ref": "w685763567"
+ },
+ {
+  "z": -666.8,
+  "side": "W",
+  "style": "white",
+  "view": "-",
+  "title": "LORNA JANE",
+  "ref": "n6575662576"
+ },
+ {
+  "z": -636.5,
+  "side": "W",
+  "style": "blue",
+  "view": "-",
+  "title": "ANZ",
+  "ref": "n9791898357"
+ },
+ {
+  "z": -630.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "ADINA GRAND",
+  "ref": "w409035079"
+ },
+ {
+  "z": -621.8,
+  "side": "E",
+  "style": "yellow",
+  "view": "-",
+  "title": "CommBank",
+  "ref": "n10774407326"
+ },
+ {
+  "z": -600.0,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "dyson",
+  "ref": "n9647125140"
+ },
+ {
+  "z": -595.5,
+  "side": "E",
+  "style": "pub",
+  "view": "-",
+  "title": "Skinners Family Hotel",
+  "ref": "w554581044"
+ },
+ {
+  "z": -583.0,
+  "side": "W",
+  "style": "slim",
+  "view": "-",
+  "title": "Brookfield Place",
+  "ref": "w1093306607"
+ },
+ {
+  "z": -563.0,
+  "side": "W",
+  "style": "white",
+  "view": "-",
+  "title": "lululemon",
+  "ref": "n5698086321"
+ },
+ {
+  "z": -546.0,
+  "side": "W",
+  "style": "sand",
+  "view": "-",
+  "title": "UGG",
+  "ref": "n12217325194"
+ },
+ {
+  "z": -539.0,
+  "side": "W",
+  "style": "blue",
+  "view": "-",
+  "title": "DECATHLON",
+  "ref": "n10722539590"
+ },
+ {
+  "z": -527.5,
+  "side": "E",
+  "style": "pub",
+  "view": "-",
+  "title": "THE ROYAL GEORGE",
+  "ref": "n9619269721"
+ },
+ {
+  "z": -518.6,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "WILL & CO",
+  "ref": "n11074355230"
+ },
+ {
+  "z": -511.9,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "NIKE",
+  "ref": "n9647349927"
+ },
+ {
+  "z": -504.2,
+  "side": "E",
+  "style": "olive",
+  "view": "ivy",
+  "title": "BAR TOTTI’S",
+  "ref": "n9647360758"
+ },
+ {
+  "z": -500.3,
+  "side": "W",
+  "style": "red",
+  "view": "-",
+  "title": "medibank",
+  "ref": "n9647358748"
+ },
+ {
+  "z": -490.4,
+  "side": "W",
+  "style": "lime",
+  "view": "west",
+  "title": "Kathmandu",
+  "ref": "n11074452572"
+ },
+ {
+  "z": -484.5,
+  "side": "E",
+  "style": "pink",
+  "view": "-",
+  "title": "muMu",
+  "ref": "n10769919625"
+ },
+ {
+  "z": -471.7,
+  "side": "E",
+  "style": "ochre",
+  "view": "-",
+  "title": "Jimmy’s Falafel",
+  "ref": "n9647290078"
+ },
+ {
+  "z": -455.4,
+  "side": "W",
+  "style": "black",
+  "view": "west",
+  "title": "nab",
+  "ref": "n5698086221"
+ },
+ {
+  "z": -448.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "SONG FOR THE MUTE",
+  "ref": "n10774407328"
+ },
+ {
+  "z": -444.9,
+  "side": "W",
+  "style": "white",
+  "view": "-",
+  "title": "HSBC",
+  "ref": "n10774407323"
+ },
+ {
+  "z": -442.4,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "SUBTYPE",
+  "ref": "n6581528601"
+ },
+ {
+  "z": -410.6,
+  "side": "E",
+  "style": "luxe",
+  "view": "-",
+  "title": "Paspaley",
+  "ref": "n9647288954"
+ },
+ {
+  "z": -382.1,
+  "side": "W",
+  "style": "white",
+  "view": "-",
+  "title": "BURBERRY",
+  "ref": "n4023188591"
+ },
+ {
+  "z": -367.4,
+  "side": "E",
+  "style": "pub",
+  "view": "-",
+  "title": "SYDNEY GPO",
+  "ref": "n5996637987"
+ },
+ {
+  "z": -356.2,
+  "side": "W",
+  "style": "gold",
+  "view": "-",
+  "title": "Van Cleef & Arpels",
+  "ref": "n6074992739"
+ },
+ {
+  "z": -346.2,
+  "side": "W",
+  "style": "luxe",
+  "view": "-",
+  "title": "GEORG JENSEN",
+  "ref": "n6474887686"
+ },
+ {
+  "z": -337.9,
+  "side": "W",
+  "style": "sand",
+  "view": "-",
+  "title": "R.M.Williams",
+  "ref": "n12217325191"
+ },
+ {
+  "z": -305.5,
+  "side": "E",
+  "style": "gold",
+  "view": "-",
+  "title": "SWISS CONCEPT",
+  "ref": "n9647295695"
+ },
+ {
+  "z": -276.4,
+  "side": "W",
+  "style": "luxe",
+  "view": "-",
+  "title": "Max Mara",
+  "ref": "n9647290419"
+ },
+ {
+  "z": -272.8,
+  "side": "E",
+  "style": "script",
+  "view": "king",
+  "title": "Cartier",
+  "ref": "n12219868233"
+ },
+ {
+  "z": -266.2,
+  "side": "W",
+  "style": "sand",
+  "view": "-",
+  "title": "LOUIS VUITTON",
+  "ref": "n4003726241"
+ },
+ {
+  "z": -240.5,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "rebel",
+  "ref": "n4341871593"
+ },
+ {
+  "z": -211.8,
+  "side": "E",
+  "style": "blue",
+  "view": "-",
+  "title": "Telstra",
+  "ref": "n5759562085"
+ },
+ {
+  "z": -194.5,
+  "side": "W",
+  "style": "black",
+  "view": "-",
+  "title": "McDonald’s",
+  "ref": "n1719531952"
+ },
+ {
+  "z": -180.9,
+  "side": "W",
+  "style": "yellow",
+  "view": "-",
+  "title": "Optus",
+  "ref": "n9892765635"
+ },
+ {
+  "z": -175.0,
+  "side": "E",
+  "style": "pub",
+  "view": "strand",
+  "title": "THE STRAND ARCADE",
+  "ref": "w195460154"
+ },
+ {
+  "z": -173.1,
+  "side": "W",
+  "style": "red",
+  "view": "-",
+  "title": "vodafone",
+  "ref": "n9892765634"
+ },
+ {
+  "z": -169.9,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "George’s Cameras",
+  "ref": "n6474887525"
+ },
+ {
+  "z": -169.0,
+  "side": "E",
+  "style": "chocolate",
+  "view": "strand",
+  "title": "Haigh’s Chocolates",
+  "ref": "n9892733512"
+ },
+ {
+  "z": -141.3,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "OAKLEY",
+  "ref": "n9892744780"
+ },
+ {
+  "z": -139.0,
+  "side": "E",
+  "style": "luxe",
+  "view": "-",
+  "title": "Jurlique",
+  "ref": "n4003708550"
+ },
+ {
+  "z": -132.8,
+  "side": "W",
+  "style": "orange",
+  "view": "-",
+  "title": "Superdry",
+  "ref": "n9892744779"
+ },
+ {
+  "z": -129.5,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "HYPE DC",
+  "ref": "n4003733590"
+ },
+ {
+  "z": -127.1,
+  "side": "W",
+  "style": "gold",
+  "view": "-",
+  "title": "MICHAEL HILL",
+  "ref": "n9892744778"
+ },
+ {
+  "z": -119.0,
+  "side": "E",
+  "style": "white",
+  "view": "books",
+  "title": "MILLIGRAM",
+  "ref": "w544415835"
+ },
+ {
+  "z": -117.5,
+  "side": "W",
+  "style": "green",
+  "view": "-",
+  "title": "St.George",
+  "ref": "n9892744777"
+ },
+ {
+  "z": -110.4,
+  "side": "E",
+  "style": "books",
+  "view": "books",
+  "title": "DYMOCKS",
+  "ref": "n9892782570"
+ },
+ {
+  "z": -92.5,
+  "side": "W",
+  "style": "red",
+  "view": "-",
+  "title": "HCF",
+  "ref": "n9892744775"
+ },
+ {
+  "z": -82.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "MYER",
+  "ref": "w214485734"
+ },
+ {
+  "z": -67.9,
+  "side": "W",
+  "style": "teal",
+  "view": "-",
+  "title": "MUSEUM OF ILLUSIONS",
+  "ref": "n9892744773"
+ },
+ {
+  "z": -66.6,
+  "side": "E",
+  "style": "black",
+  "view": "tech",
+  "title": "SAMSUNG",
+  "ref": "n9892719847"
+ },
+ {
+  "z": -60.9,
+  "side": "W",
+  "style": "pink",
+  "view": "-",
+  "title": "Priceline Pharmacy",
+  "ref": "n4788724035"
+ },
+ {
+  "z": -53.3,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "sunglass hut",
+  "ref": "n9892744772"
+ },
+ {
+  "z": -48.0,
+  "side": "E",
+  "style": "westfield",
+  "view": "tech",
+  "title": "Westfield",
+  "ref": "w214485734"
+ },
+ {
+  "z": -47.0,
+  "side": "W",
+  "style": "white",
+  "view": "-",
+  "title": "COTTON ON",
+  "ref": "n12979117240"
+ },
+ {
+  "z": -39.4,
+  "side": "W",
+  "style": "yellow",
+  "view": "-",
+  "title": "CommBank",
+  "ref": "n20827957"
+ },
+ {
+  "z": -6.8,
+  "side": "E",
+  "style": "gold",
+  "view": "-",
+  "title": "GOWINGS",
+  "ref": "w387743065"
+ },
+ {
+  "z": 10.4,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "Kidstuff",
+  "ref": "n9892720602"
+ },
+ {
+  "z": 17.2,
+  "side": "W",
+  "style": "slim",
+  "view": "north",
+  "title": "COUNTRY ROAD",
+  "ref": "n9892744769"
+ },
+ {
+  "z": 20.8,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "platypus",
+  "ref": "n9892720600"
+ },
+ {
+  "z": 26.0,
+  "side": "W",
+  "style": "navy",
+  "view": "north",
+  "title": "POLO RALPH LAUREN",
+  "ref": "w40717424"
+ },
+ {
+  "z": 26.3,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "MICK SIMMONS SPORT",
+  "ref": "n9892720599"
+ },
+ {
+  "z": 35.2,
+  "side": "E",
+  "style": "blue",
+  "view": "-",
+  "title": "Downtown Souvenirs",
+  "ref": "n9888910132"
+ },
+ {
+  "z": 55.1,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "Flight Centre",
+  "ref": "n9892629821"
+ },
+ {
+  "z": 69.3,
+  "side": "E",
+  "style": "black",
+  "view": "bon",
+  "title": "BONIIK",
+  "ref": "n9892750514"
+ },
+ {
+  "z": 71.3,
+  "side": "W",
+  "style": "luxe",
+  "view": "-",
+  "title": "COACH",
+  "ref": "n9892740825"
+ },
+ {
+  "z": 84.6,
+  "side": "W",
+  "style": "gold",
+  "view": "-",
+  "title": "QUEEN VICTORIA BUILDING",
+  "ref": "w40717424"
+ },
+ {
+  "z": 90.0,
+  "side": "E",
+  "style": "navy",
+  "view": "-",
+  "title": "Hilton",
+  "ref": "w270316692"
+ },
+ {
+  "z": 106.1,
+  "side": "W",
+  "style": "luxe",
+  "view": "-",
+  "title": "JIMMY CHOO",
+  "ref": "n9892740824"
+ },
+ {
+  "z": 121.7,
+  "side": "E",
+  "style": "olive",
+  "view": "-",
+  "title": "THE GROUNDS OF THE CITY",
+  "ref": "n5309791823"
+ },
+ {
+  "z": 137.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "THE GALERIES",
+  "ref": "w270316691"
+ },
+ {
+  "z": 153.2,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "Crumpler",
+  "ref": "n10205156200"
+ },
+ {
+  "z": 162.7,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "NUTRITION WAREHOUSE",
+  "ref": "n9892733463"
+ },
+ {
+  "z": 167.9,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "VANS",
+  "ref": "n3981230967"
+ },
+ {
+  "z": 170.1,
+  "side": "W",
+  "style": "chocolate",
+  "view": "-",
+  "title": "Haigh’s Chocolates",
+  "ref": "n9892740821"
+ },
+ {
+  "z": 180.9,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "Workshop Espresso",
+  "ref": "n3981230968"
+ },
+ {
+  "z": 188.9,
+  "side": "E",
+  "style": "yellow",
+  "view": "-",
+  "title": "CHEMIST WAREHOUSE",
+  "ref": "n3996822660"
+ },
+ {
+  "z": 261.0,
+  "side": "E",
+  "style": "green",
+  "view": "town",
+  "title": "Woolworths",
+  "ref": "w387741340"
+ },
+ {
+  "z": 281.8,
+  "side": "E",
+  "style": "white",
+  "view": "town",
+  "title": "Foot Locker",
+  "ref": "n5563533552"
+ },
+ {
+  "z": 290.8,
+  "side": "E",
+  "style": "yellow",
+  "view": "-",
+  "title": "CommBank",
+  "ref": "n3930018257"
+ },
+ {
+  "z": 298.1,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "WASTELAND",
+  "ref": "n3930018258"
+ },
+ {
+  "z": 308.2,
+  "side": "E",
+  "style": "olive",
+  "view": "-",
+  "title": "Hustle Sandwich Coffee",
+  "ref": "n14047987452"
+ },
+ {
+  "z": 336.3,
+  "side": "E",
+  "style": "blue",
+  "view": "-",
+  "title": "DECATHLON",
+  "ref": "n12979118674"
+ },
+ {
+  "z": 346.8,
+  "side": "E",
+  "style": "sand",
+  "view": "-",
+  "title": "UGG",
+  "ref": "n14047987448"
+ },
+ {
+  "z": 386.9,
+  "side": "W",
+  "style": "red",
+  "view": "kfc",
+  "title": "KFC",
+  "ref": "n3930018159"
+ },
+ {
+  "z": 398.8,
+  "side": "W",
+  "style": "sand",
+  "view": "-",
+  "title": "machi machi",
+  "ref": "n12338933542"
+ },
+ {
+  "z": 410.3,
+  "side": "W",
+  "style": "black",
+  "view": "-",
+  "title": "SOLE MATE",
+  "ref": "n3977391965"
+ },
+ {
+  "z": 418.9,
+  "side": "E",
+  "style": "sand",
+  "view": "-",
+  "title": "BONO espresso + eatery",
+  "ref": "n13661315701"
+ },
+ {
+  "z": 427.7,
+  "side": "W",
+  "style": "red",
+  "view": "-",
+  "title": "Uncle Tetsu’s",
+  "ref": "n5784122955"
+ },
+ {
+  "z": 435.8,
+  "side": "E",
+  "style": "purple",
+  "view": "-",
+  "title": "Chatime",
+  "ref": "n12117706179"
+ },
+ {
+  "z": 467.5,
+  "side": "W",
+  "style": "red",
+  "view": "albion",
+  "title": "HUNGRY JACK’S",
+  "ref": "n1268341014"
+ },
+ {
+  "z": 483.1,
+  "side": "W",
+  "style": "ochre",
+  "view": "-",
+  "title": "KOKO",
+  "ref": "n9688861610"
+ },
+ {
+  "z": 500.0,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "McDonald’s",
+  "ref": "n3977392058"
+ },
+ {
+  "z": 503.0,
+  "side": "W",
+  "style": "pine",
+  "view": "albion",
+  "title": "STARBUCKS COFFEE",
+  "ref": "n3977391968"
+ },
+ {
+  "z": 508.6,
+  "side": "W",
+  "style": "blue",
+  "view": "-",
+  "title": "Allied Mart",
+  "ref": "n3977391967"
+ },
+ {
+  "z": 520.4,
+  "side": "E",
+  "style": "ochre",
+  "view": "koko",
+  "title": "KOKO AMUSEMENT",
+  "ref": "n9688864514"
+ },
+ {
+  "z": 521.4,
+  "side": "W",
+  "style": "pub",
+  "view": "albion",
+  "title": "ALBION PLACE HOTEL",
+  "ref": "n2069354125"
+ },
+ {
+  "z": 532.2,
+  "side": "W",
+  "style": "orange",
+  "view": "-",
+  "title": "North Indian Flavour",
+  "ref": "n9892655856"
+ },
+ {
+  "z": 538.1,
+  "side": "W",
+  "style": "pink",
+  "view": "-",
+  "title": "yogurberry",
+  "ref": "n12325630633"
+ },
+ {
+  "z": 538.5,
+  "side": "E",
+  "style": "sand",
+  "view": "-",
+  "title": "The Dough Collective",
+  "ref": "n3979140560"
+ },
+ {
+  "z": 544.7,
+  "side": "E",
+  "style": "yellow",
+  "view": "-",
+  "title": "CHEMIST WAREHOUSE",
+  "ref": "n6738140586"
+ },
+ {
+  "z": 554.2,
+  "side": "E",
+  "style": "teal",
+  "view": "-",
+  "title": "Brewtopia",
+  "ref": "n14072227685"
+ },
+ {
+  "z": 559.4,
+  "side": "W",
+  "style": "orange",
+  "view": "-",
+  "title": "Sushi Hub",
+  "ref": "n12325630634"
+ },
+ {
+  "z": 565.2,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "MINISO",
+  "ref": "n12326779648"
+ },
+ {
+  "z": 567.8,
+  "side": "W",
+  "style": "yellow",
+  "view": "-",
+  "title": "Pepper Lunch",
+  "ref": "n318861042"
+ },
+ {
+  "z": 571.6,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "IPPONDO",
+  "ref": "n12326779645"
+ },
+ {
+  "z": 576.1,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "The Momos Hub",
+  "ref": "n12326779636"
+ },
+ {
+  "z": 582.5,
+  "side": "E",
+  "style": "pink",
+  "view": "film",
+  "title": "Hama Film",
+  "ref": "n12326779642"
+ },
+ {
+  "z": 582.9,
+  "side": "E",
+  "style": "purple",
+  "view": "film",
+  "title": "KONO KARAOKE",
+  "ref": "n12326779647"
+ },
+ {
+  "z": 583.0,
+  "side": "W",
+  "style": "pub",
+  "view": "-",
+  "title": "Three Wise Monkeys",
+  "ref": "n1568881825"
+ },
+ {
+  "z": 609.3,
+  "side": "W",
+  "style": "gold",
+  "view": "-",
+  "title": "SIR JOHN YOUNG HOTEL",
+  "ref": "n20930467"
+ },
+ {
+  "z": 622.4,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "THE NORTH FACE",
+  "ref": "n10748158513"
+ },
+ {
+  "z": 626.0,
+  "side": "W",
+  "style": "pub",
+  "view": "-",
+  "title": "Cheers Bar",
+  "ref": "n20930468"
+ },
+ {
+  "z": 650.0,
+  "side": "W",
+  "style": "navy",
+  "view": "-",
+  "title": "CITY OF SYDNEY RSL",
+  "ref": "n20930483"
+ },
+ {
+  "z": 678.8,
+  "side": "E",
+  "style": "black",
+  "view": "-",
+  "title": "nab",
+  "ref": "n20930485"
+ },
+ {
+  "z": 715.0,
+  "side": "E",
+  "style": "slim",
+  "view": "-",
+  "title": "WORLD SQUARE",
+  "ref": "w547012466"
+ },
+ {
+  "z": 737.0,
+  "side": "E",
+  "style": "pub",
+  "view": "-",
+  "title": "WORLD SQUARE PUB",
+  "ref": "n1268711129"
+ },
+ {
+  "z": 742.5,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "HUNGRY JACK’S",
+  "ref": "n13234121057"
+ },
+ {
+  "z": 758.7,
+  "side": "W",
+  "style": "dark",
+  "view": "-",
+  "title": "RABEN FOOTWEAR",
+  "ref": "n4021094089"
+ },
+ {
+  "z": 777.5,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "One Stop Kebabz",
+  "ref": "n9886729732"
+ },
+ {
+  "z": 787.1,
+  "side": "E",
+  "style": "blue",
+  "view": "-",
+  "title": "Currency XChange",
+  "ref": "n12993651201"
+ },
+ {
+  "z": 791.2,
+  "side": "E",
+  "style": "teal",
+  "view": "-",
+  "title": "Blue Moon Cakes & Coffee",
+  "ref": "n13916812801"
+ },
+ {
+  "z": 801.2,
+  "side": "W",
+  "style": "slim",
+  "view": "-",
+  "title": "Pensione Hotel",
+  "ref": "n20930513"
+ },
+ {
+  "z": 821.5,
+  "side": "E",
+  "style": "red",
+  "view": "-",
+  "title": "杨国福麻辣烫",
+  "ref": "n14324500558"
+ },
+ {
+  "z": 825.4,
+  "side": "E",
+  "style": "sand",
+  "view": "-",
+  "title": "ISSHO CAFE",
+  "ref": "n14296058434"
+ },
+ {
+  "z": 831.9,
+  "side": "W",
+  "style": "porcelain",
+  "view": "chin",
+  "title": "CHARLIE CHANS BAR",
+  "ref": "n20930514"
+ },
+ {
+  "z": 880.8,
+  "side": "E",
+  "style": "white",
+  "view": "-",
+  "title": "HSBC",
+  "ref": "n20930516"
+ },
+ {
+  "z": 908.8,
+  "side": "W",
+  "style": "pub",
+  "view": "-",
+  "title": "HAYMARKET HOTEL",
+  "ref": "n1912642792"
+ },
+ {
+  "x": 226,
+  "z": -1033,
+  "building": 335687879,
+  "style": "gold",
+  "view": "-",
+  "title": "THE SHIP INN",
+  "ref": "n20959065"
+ },
+ {
+  "x": 255,
+  "z": -1030,
+  "building": 335687879,
+  "style": "red",
+  "view": "-",
+  "title": "FOUR FROGS CRÊPERIE",
+  "ref": "n5577355223"
+ },
+ {
+  "x": 270,
+  "z": -1028,
+  "building": 335687879,
+  "style": "slim",
+  "view": "-",
+  "title": "GATEWAY",
+  "ref": "w335687879"
+ },
+ {
+  "x": 301,
+  "z": -1025,
+  "building": 335687879,
+  "style": "teal",
+  "view": "-",
+  "title": "AUSTRALIA THE GIFT",
+  "ref": "n4739118621"
+ },
+ {
+  "x": 312,
+  "z": -1024,
+  "building": 335687879,
+  "style": "pub",
+  "view": "-",
+  "title": "PARAGON HOTEL",
+  "ref": "w335687879"
+ },
+ {
+  "x": 75,
+  "z": -1015,
+  "building": 477239070,
+  "style": "chocolate",
+  "view": "watches",
+  "title": "WATCHES of SWITZERLAND",
+  "ref": "n12979080504"
+ },
+ {
+  "x": 81,
+  "z": -1040,
+  "building": 477239070,
+  "style": "gold",
+  "view": "-",
+  "title": "MODE KITCHEN & BAR",
+  "ref": "n7055961986"
+ },
+ {
+  "x": 74,
+  "z": -924,
+  "building": 537523565,
+  "style": "white",
+  "view": "-",
+  "title": "AVENUE ON GEORGE",
+  "ref": "n10774441286"
+ },
+ {
+  "x": 60,
+  "z": -890,
+  "building": 335697851,
+  "style": "white",
+  "view": "-",
+  "title": "THISBOWL",
+  "ref": "n12192263349"
+ },
+ {
+  "x": 38,
+  "z": -864,
+  "building": 544428486,
+  "style": "dark",
+  "view": "morrison",
+  "title": "THE MORRISON",
+  "ref": "n7097353599"
+ },
+ {
+  "x": -128,
+  "z": 920,
+  "building": 173175353,
+  "style": "pine",
+  "view": "-",
+  "title": "STARBUCKS COFFEE",
+  "ref": "n1266571187"
+ },
+ {
+  "x": -161,
+  "z": 930,
+  "building": 553843809,
+  "style": "blue",
+  "view": "-",
+  "title": "ANZ",
+  "ref": "n20930518"
+ },
+ {
+  "x": -164,
+  "z": 938,
+  "building": 553843809,
+  "style": "red",
+  "view": "palace",
+  "title": "WESTPAC",
+  "ref": "n20930521"
+ },
+ {
+  "x": -131,
+  "z": 933,
+  "building": 173175353,
+  "style": "slim",
+  "view": "-",
+  "title": "CAPITOL SQUARE",
+  "ref": "n20930520"
+ },
+ {
+  "x": -133,
+  "z": 943,
+  "building": 173175353,
+  "style": "teal",
+  "view": "-",
+  "title": "ChaPanda",
+  "ref": "n5608433421"
+ },
+ {
+  "x": -135,
+  "z": 950,
+  "building": 173175353,
+  "style": "green",
+  "view": "-",
+  "title": "7-Eleven",
+  "ref": "n1266624691"
+ },
+ {
+  "x": -137,
+  "z": 958,
+  "building": 173175353,
+  "style": "pub",
+  "view": "palace",
+  "title": "PALACE HOTEL",
+  "ref": "n4027298790"
+ },
+ {
+  "x": -154,
+  "z": 1003,
+  "building": 548918505,
+  "style": "red",
+  "view": "-",
+  "title": "Colourful Yunnan",
+  "ref": "n6738140585"
+ },
+ {
+  "x": -186,
+  "z": 992,
+  "building": 553843834,
+  "style": "yellow",
+  "view": "-",
+  "title": "CommBank",
+  "ref": "w553843834"
+ },
+ {
+  "x": -190,
+  "z": 1022,
+  "building": 553843829,
+  "style": "pink",
+  "view": "-",
+  "title": "Kinly Beauty",
+  "ref": "n5239284028"
+ },
+ {
+  "x": -165,
+  "z": 1042,
+  "building": 548918503,
+  "style": "red",
+  "view": "-",
+  "title": "Cash Mall",
+  "ref": "n325246951"
+ },
+ {
+  "x": -201,
+  "z": 1054,
+  "building": 553852839,
+  "style": "pub",
+  "view": "-",
+  "title": "MOUNTBATTEN HOTEL",
+  "ref": "n20930527"
+ },
+ {
+  "x": -170,
+  "z": 1055,
+  "building": 548918504,
+  "style": "red",
+  "view": "-",
+  "title": "KFC",
+  "ref": "n5240187415"
+ },
+ {
+  "x": -171,
+  "z": 1059,
+  "building": 548918504,
+  "style": "ochre",
+  "view": "-",
+  "title": "Nua Lao Thai",
+  "ref": "n5240187416"
+ },
+ {
+  "x": -204,
+  "z": 1062,
+  "building": 553852853,
+  "style": "sand",
+  "view": "pasteur",
+  "title": "ACEBEN PAWNBROKERS",
+  "ref": "n5240186385"
+ },
+ {
+  "x": -174,
+  "z": 1067,
+  "building": 548918499,
+  "style": "yellow",
+  "view": "-",
+  "title": "CASH STOP",
+  "ref": "n5240187413"
+ },
+ {
+  "x": -206,
+  "z": 1070,
+  "building": 553852855,
+  "style": "red",
+  "view": "pasteur",
+  "title": "TOBACCO STATION",
+  "ref": "w553852855"
+ },
+ {
+  "x": -208,
+  "z": 1076,
+  "building": 553852855,
+  "style": "porcelain",
+  "view": "pasteur",
+  "title": "PASTEUR VIETNAMESE RESTAURANT",
+  "ref": "n14047981989"
+ },
+ {
+  "x": -210,
+  "z": 1082,
+  "building": 553852851,
+  "style": "ochre",
+  "view": "-",
+  "title": "PHO GIA HOI",
+  "ref": "n14047981988"
+ },
+ {
+  "x": -177,
+  "z": 1080,
+  "building": 548918499,
+  "style": "black",
+  "view": "-",
+  "title": "HAEYOOM",
+  "ref": "n5240187412"
+ },
+ {
+  "x": -216,
+  "z": 1103,
+  "building": 553852849,
+  "style": "gold",
+  "view": "-",
+  "title": "GREAT SOUTHERN HOTEL",
+  "ref": "w553852849"
+ },
+ {
+  "x": -178,
+  "z": 1157,
+  "building": 548918498,
+  "style": "orange",
+  "view": "-",
+  "title": "Sydney City Kebabs",
+  "ref": "n3476198928"
+ },
+ {
+  "x": -165,
+  "z": 1165,
+  "building": 188105512,
+  "style": "blue",
+  "view": "-",
+  "title": "EzyMart",
+  "ref": "n3476198927"
+ },
+ {
+  "x": -149,
+  "z": 1175,
+  "building": 188105512,
+  "style": "teal",
+  "view": "-",
+  "title": "YHA SYDNEY CENTRAL",
+  "ref": "w188105512"
+ },
+ {
+  "x": -137,
+  "z": 1183,
+  "building": 188105512,
+  "style": "white",
+  "view": "-",
+  "title": "in cafe",
+  "ref": "n3476205573"
+ },
+ {
+  "x": -47,
+  "z": 1261,
+  "building": 16748116,
+  "style": "olive",
+  "view": "-",
+  "title": "Manoushi Espresso",
+  "ref": "n13392079401"
+ },
+ {
+  "x": -15,
+  "z": 1283,
+  "building": 16748116,
+  "style": "dark",
+  "view": "-",
+  "title": "AUSTRALIAN DESIGN & CO",
+  "ref": "n10636111252"
+ },
+ {
+  "x": 83,
+  "z": 1463,
+  "building": 95040866,
+  "style": "navy",
+  "view": "-",
+  "title": "SYDNEY DENTAL HOSPITAL",
+  "ref": "w95040866"
+ }
+]

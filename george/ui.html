@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sydney Light Rail · L1 Dulwich Hill · L2 Randwick · L3 Kingsford</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow:hidden;color:#17283b;background:#d6e5ed;font:14px "Helvetica Neue",Arial,"PingFang SC",sans-serif;user-select:none;--ink:#15293a;--red:#d81732;--side:clamp(16px,2.8vw,56px)}
+button,input{cursor:pointer;color:inherit;font:inherit}
+button{padding:0;background:none;border:0;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:color .2s,background .2s}
+button:focus-visible{outline:2px solid #e72543;outline-offset:3px}
+button:hover{background:#e1e6ea}
+svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#world{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}
+#world:active{cursor:grabbing}
+header,footer,.row,nav,.tag,.label{display:flex;align-items:center}
+header,footer,.credits,#hint{position:fixed;z-index:2;transition:opacity .25s}
+header{top:var(--side);left:var(--side);right:var(--side);justify-content:space-between;pointer-events:none;align-items:flex-start}
+header>*{pointer-events:auto}
+.tag,nav,.round,footer{background:#fffff9f5;box-shadow:0 3px 19px #0c21341f,0 1px 4px #16263212}
+.tag{padding:12px 20px 12px 13px;gap:14px;border-radius:13px}
+.badge{width:43px;height:43px;display:grid;place-items:center;border-radius:100%;color:white;font-weight:750;font-size:22px;letter-spacing:-.065em;background:#e01937}
+.label{gap:9px;font-weight:750;letter-spacing:-.045em;font-size:22px;line-height:1.06}
+small{display:block;margin-top:5px;font-size:11px;letter-spacing:.018em;font-weight:500;color:#536377}
+nav{padding:5px;border-radius:12px;gap:2px}
+nav button{font-size:13px;font-weight:600;padding:0 15px;gap:7px;border-radius:8px;height:36px}
+nav button.on{background:var(--ink);color:white}
+.row{gap:10px}
+.round{width:46px;height:46px;border-radius:12px}
+footer{bottom:max(34px,5vh);left:50%;transform:translateX(-50%);border-radius:17px;padding:13px 17px 13px 13px;gap:16px;width:min(660px,92vw)}
+#pause{border-radius:50%;color:white;background:var(--ink);width:43px;height:43px}
+#pause:hover{background:#30506b}
+#pause svg{width:18px;height:18px;fill:currentColor;stroke:none}
+#meter{width:68px;display:flex;gap:5px;align-items:baseline}
+#meter strong{font-size:26px;min-width:29px;text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.06em}
+#meter span{font:500 11px Arial;color:#556273}
+.route{flex:1;position:relative;min-width:0;padding-top:1px}
+.names{display:flex;justify-content:space-between;font-size:11px;font-weight:600;line-height:19px;color:#526071}
+.names b{position:absolute;left:var(--stop);transform:translateX(-50%);color:var(--ink)}
+.bar{height:20px;display:flex;align-items:center;position:relative}
+.bar i{height:9px;width:9px;border:2px solid var(--ink);background:white;position:absolute;left:var(--stop);transform:translateX(-50%);pointer-events:none;border-radius:50%}
+input[type=range]{width:100%;appearance:none;-webkit-appearance:none;background:linear-gradient(90deg,var(--red) var(--p),#c6ccd0 var(--p));border-radius:8px;height:4px;margin:0}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border-radius:50%;width:14px;height:14px;background:var(--red);border:2px solid #fff;box-shadow:0 1px 6px #121a3240;position:relative;z-index:3}
+input::-moz-range-thumb{background:var(--red);border:2px solid white;border-radius:50%}
+#rate,#reset,#hide{height:35px;padding:0 7px;border-radius:7px;font-weight:650}
+#rate{width:45px;background:#e9edf0;font-size:13px}
+#reset{margin-right:-8px}
+.credits{bottom:8px;left:var(--side);right:var(--side);display:flex;justify-content:space-between;color:white;text-shadow:0 1px 4px #05162e,0 0 6px #05162e;font-size:10px;pointer-events:none}
+a{color:inherit;pointer-events:auto}
+.credits a{text-decoration:none}
+#hint{left:50%;bottom:calc(max(34px,5vh) + 85px);transform:translateX(-50%);font-size:12px;background:#102134ac;white-space:nowrap;letter-spacing:.04em;color:white;border-radius:16px;padding:7px 14px;pointer-events:none}
+body.clear header,body.clear footer,body.clear #hint{opacity:0;visibility:hidden}
+body.clear .credits span{opacity:0}
+#reveal{position:fixed;right:14px;bottom:20px;display:none;opacity:.65;z-index:3}
+body.clear #reveal{display:flex}
+dialog{max-height:92vh;overflow-y:auto;width:min(480px,92vw);border-radius:19px;border:0;padding:28px;color:var(--ink);background:#fffef9;line-height:1.65;user-select:text}
+dialog::backdrop{background:#13253666;backdrop-filter:blur(6px)}
+dialog h2{margin:0;letter-spacing:-.045em}
+#close{position:absolute;top:22px;right:24px;font-size:25px;width:36px;height:36px;border-radius:50%}
+dialog a{color:#ac1835}
+#status{color:#a6cbdc}
+#loading{inset:0;display:grid;place-items:center;font-size:17px;position:fixed;background:#fffdf4;z-index:6;letter-spacing:.05em;pointer-events:none}
+@media(max-width:820px){.tag{padding:10px;gap:9px}.label{font-size:18px}.tag small{font-size:10px}.badge{width:38px;height:38px;font-size:19px}nav button{padding:0 10px}footer{gap:10px}nav svg{display:none}}
+@media(max-width:635px){header{flex-direction:column;gap:9px}.row{gap:7px}.round{height:39px;width:39px}nav{padding:4px}nav button{height:31px;font-size:12px}#info{position:fixed;right:var(--side);top:var(--side)}footer{padding:10px;gap:7px;flex-wrap:wrap;justify-content:space-between;bottom:32px}.route{order:-1;flex-basis:100%;margin:0 7px}.names{font-size:11px}.bar{height:17px}#pause{width:36px;height:36px}#meter{margin-right:auto}#hint{bottom:155px;font-size:11px}.credits{font-size:9px}.credits span{display:none}}
+@media(max-height:490px){footer{bottom:20px;padding:7px 12px}#hint,.credits span{display:none}.credits{bottom:3px}header{top:12px}}
+#plan{position:fixed;top:calc(var(--side) + 80px);left:var(--side);width:auto;height:min(390px,calc(100vh - 266px));z-index:2;border:4px solid #fffef9;border-radius:14px;box-shadow:0 4px 20px #0c213429;cursor:pointer}
+#mapButton[aria-pressed=true]{background:var(--ink);color:white}
+.clear #plan{visibility:hidden}
+@media(max-width:635px){#mapButton{position:fixed;right:calc(var(--side) + 46px);top:var(--side)}#plan{top:calc(var(--side) + 115px);height:min(310px,calc(100vh - 300px))}}
+@media(max-height:490px){#plan{height:calc(100vh - 150px);top:68px}}
+footer{width:min(900px,94vw);gap:13px}
+.names{height:22px;position:relative}
+.names button{position:absolute;top:0;line-height:20px;transform:translateX(-50%);font-size:12px;white-space:nowrap;letter-spacing:-.01em;border-radius:5px;padding:0 3px}
+.names .current,.names button:hover{color:var(--red)}
+.names button:first-child{transform:translateX(-38%)}
+.names button:last-child{transform:translateX(-70%)}
+.route{margin:0 14px}
+.bar i.done{background:var(--red);border-color:var(--red)}
+#sound{width:37px;height:37px;border-radius:50%;background:#fbe5e5;color:#c41d37}
+#sound[aria-pressed=true]{background:#e7eef0;color:var(--ink)}
+#sound[aria-pressed=true] .silent,#sound[aria-pressed=false] .audible{display:none}
+#caption{position:fixed;bottom:calc(max(34px,5vh) + 86px);left:50%;transform:translateX(-50%);padding:9px 16px;color:white;background:#122435eb;font-weight:550;border-radius:18px;white-space:nowrap;letter-spacing:.01em}
+.clear #caption{display:none}
+#stationName{white-space:nowrap;min-width:120px;font-size:21px}
+@media(max-width:860px){footer{gap:8px}.names button{font-size:11px}.route{margin:0 8px}.names button:first-child{transform:translateX(-28%)}.names button:last-child{transform:translateX(-75%)}}
+@media(max-width:770px){footer{padding:10px;gap:7px;flex-wrap:wrap;justify-content:space-between;bottom:32px}.route{order:-1;flex-basis:100%;margin:0 12px}.names button{font-size:11px}#pause{width:36px;height:36px}#meter{margin-right:auto}#caption,#hint{bottom:155px}#hint{font-size:10px}.names button:first-child{left:0!important;transform:none}.names button:last-child{left:auto!important;right:0;transform:none}}
+@media(max-width:460px){.names button{font-size:10px;padding:0}.names button:nth-child(2){left:31%!important}.names button:nth-child(4){left:67%!important}.route{margin:0 3px}#stationName{font-size:17px;min-width:108px}}
+@media(max-width:365px){.names button{font-size:9px}footer{gap:3px}.names button:nth-child(2){left:31%!important}}
+@media(max-height:490px){#caption{bottom:126px}#plan{height:calc(100vh - 210px);top:84px}}
+#openShops.selected{background:var(--ink);color:white}
+#directory[open]{display:flex;flex-direction:column;overflow:hidden;padding:23px 22px 12px;width:min(490px,94vw);height:min(690px,88dvh)}
+#directory h2{font-size:22px}
+#shopCount{font:500 13px Arial;letter-spacing:0;color:#6c7881;margin-left:12px}
+#closeShops{position:absolute;top:21px;right:18px;font-size:24px;width:36px;height:36px;border-radius:50%}
+#directory p{font-size:12px;color:#586775;margin:5px 0 12px}
+#shopQuery{padding:11px 14px;border-radius:9px;background:#eef0ed;border:1px solid #dde1df;cursor:text;margin-bottom:8px;outline-color:var(--red);font-size:16px}
+#shopResults{overflow-y:auto;overscroll-behavior:contain;min-height:0}
+#shopResults>div:not([hidden]){display:flex;align-items:center;border-bottom:1px solid #e6e5de;gap:6px}
+#shopResults button{display:grid;grid-template-columns:6px 1fr;column-gap:12px;text-align:left;flex:1;padding:10px 5px;border-radius:8px;outline-offset:-2px}
+#shopResults button:hover{background:#f0efea}
+#shopResults i{grid-row:span 2;align-self:stretch;border-radius:5px;border:1px solid #0001}
+#shopResults small{margin:0}
+#shopResults a{display:block;font-size:11px;text-align:right;padding:3px 4px;text-decoration:none}
+#shopResults a:hover{text-decoration:underline}
+#journey{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:195px}
+@media(max-width:935px){nav button{padding:0 9px}nav svg{display:none}}
+@media(max-width:735px){header{flex-direction:column;gap:9px}#info{position:fixed;right:var(--side);top:var(--side)}}
+@media(max-width:430px){#openShops{position:fixed;right:calc(var(--side) + 46px);top:var(--side)}#journey{max-width:146px}}
+@media(max-width:350px){#journey{max-width:112px}nav button{padding:0 6px}}
+footer{width:min(1110px,95vw)}
+.names button:first-child{left:0!important;transform:none}
+.names button:last-child{left:auto!important;right:0;transform:none}
+.names button:nth-child(2){left:18.2%!important}
+.names button:nth-child(4){left:44%!important}
+@media(max-width:1040px){
+ footer{padding:10px;gap:7px;flex-wrap:wrap;justify-content:space-between;bottom:30px}
+ .route{order:-1;flex-basis:100%;margin:0 12px}
+ .names button{font-size:11px}
+ #pause{width:36px;height:36px}#meter{margin-right:auto}
+ #caption,#hint{bottom:155px}
+}
+@media(max-width:700px){
+ .names{height:40px}.names button{font-size:10px}
+ .names button:nth-child(even){top:19px}
+ .names button:nth-child(3){left:32%!important}
+ .names button:nth-child(5){left:55%!important}
+ .names button:nth-child(7){left:84%!important}
+ .route{margin:0 4px}#hint,#caption{bottom:172px}
+}
+@media(max-width:386px){.names button{font-size:9px;padding:0}.names button:nth-child(3){left:31%!important}}
+#bayViews:not([hidden]){display:flex;position:fixed;top:calc(var(--side) + 61px);right:var(--side);background:#162c40d9;color:white;border-radius:12px;padding:4px;gap:3px;z-index:3}
+#bayViews button{border-radius:8px;padding:8px 12px;font-size:12px;font-weight:550}
+#bayViews .active,#bayViews button:hover{color:#162c40;background:#fffef8}
+.clear #bayViews{visibility:hidden}
+@media(max-width:1030px){nav svg{display:none}nav button{padding:0 9px}}
+@media(max-width:790px){header{flex-direction:column;gap:9px}#info{position:fixed;right:var(--side);top:var(--side)}#bayViews:not([hidden]){left:var(--side);right:auto;top:calc(var(--side) + 126px)}}
+@media(max-width:635px){#openShops{position:fixed;right:calc(var(--side) + 46px);top:var(--side)}#mapButton{position:fixed;right:calc(var(--side) + 92px);top:var(--side)}#journey{max-width:124px}nav button{padding:0 11px}#bayViews:not([hidden]){top:calc(var(--side) + 116px)}}
+@media(max-width:370px){#mapButton{position:static}nav button{padding:0 7px}#bayViews button{padding:7px}}
+@media(max-width:410px){#bayViews button{font-size:11px;padding:7px}}
+@media(max-width:350px){#bayViews button{font-size:10px;padding:6px}#journey{max-width:112px}}
+
+.names{height:auto;display:grid;grid-template-columns:repeat(7,1fr);gap:2px 0}
+.names button{position:static!important;transform:none!important;font-size:clamp(10px,1vw,12px);padding:0 2px}
+.names .current{background:#d91d3510}
+@media(max-width:1000px){footer{flex-wrap:wrap;gap:7px}.route{order:-1;flex-basis:100%}#caption,#hint{bottom:172px}}
+@media(max-width:719px){.names{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none}.names button{font-size:11px;flex:none;padding:2px 3px}}
+#lines{display:flex;background:#e7ebeb;border-radius:32px;padding:3px}
+#lines button{border-radius:50%;width:37px;height:37px;font-size:17px;font-weight:750;letter-spacing:-.04em}
+#lines [aria-pressed=true]{background:var(--red);color:white;box-shadow:0 2px 5px #500b1821}
+@media(min-width:720px){.names{display:flex;flex-wrap:wrap;justify-content:center;column-gap:0}.names button{flex:0 0 14.28%;font-size:clamp(10px,.86vw,12px)}.kingsford .names button:nth-child(-n+8){flex-basis:12.5%}}
+@media(max-width:920px){header{flex-direction:column;gap:9px}#plan{top:145px}#bayViews:not([hidden]){top:152px}}
+@media(max-width:635px){#lines button{width:29px;height:29px;font-size:14px}.tag{gap:6px;padding:8px}.label{font-size:15px!important}.row{gap:4px}#mapButton,#openShops,#info{position:static}.row nav button{padding:0 7px}.row .round{width:32px;height:32px}}
+#climate{position:fixed;z-index:8;right:var(--side);top:calc(var(--side) + 60px);width:256px;background:#fffef8f7;padding:14px;border-radius:16px;box-shadow:0 8px 32px #0c213426;backdrop-filter:blur(12px)}
+#climate div{display:flex;justify-content:space-between;align-items:center;gap:4px}
+#climate button{font-size:12px;padding:7px 9px;border-radius:8px;font-weight:600}
+#climate #weatherClose{font-size:21px;padding:1px 8px}
+#climate #hourSlider{display:block;width:100%;margin:15px 0 6px;accent-color:var(--red)}
+#weatherOptions{margin:12px 0 0;background:#e8ebea;padding:3px;border-radius:9px}
+#climate button[aria-pressed=true]{background:#1a3143;color:white}
+#cycle{margin-top:10px;width:100%}
+.clear #climate{display:none}
+@media(min-width:720px){.innerwest .names button,.innerwest .names button:nth-child(n){flex:0 0 12.5%;font-size:clamp(9px,.8vw,12px)}}
+@media(max-width:1120px){header{flex-direction:column;gap:8px}#climate{top:146px}#bayViews:not([hidden]){top:148px;left:var(--side);right:auto}#info,#mapButton,#openShops{position:static}#plan{top:145px}}
+@media(max-width:720px){.row{gap:3px}.row nav button{font-size:11px;padding:0 5px}.row .round{width:30px;height:32px}.row nav{padding:2px;gap:0}#hint{display:none}.innerwest .names button{font-size:11px}.tag{max-width:calc(100vw - 32px)}#stationName{font-size:14px!important}}
+@media(max-width:380px){.row nav button{padding:0 3px}.row .round{width:27px}}
+</style></head>
+<body>
+<canvas id="world" aria-label="悉尼 L1 / L2 / L3 实时三维轻轨，拖动旋转，滚轮缩放"></canvas>
+<div id="loading">Sydney　/　L1 · L2 · L3</div>
+<header><div class="tag"><div id="lines" role="group" aria-label="切换线路"><button id="line1" title="L1 · Dulwich Hill" aria-pressed="false">L1</button><button id="line2" title="L2 · Randwick" aria-pressed="true">L2</button><button id="line3" title="L3 · Juniors Kingsford" aria-pressed="false">L3</button></div><div><div class="label" id="stationName">Circular Quay</div><small id="journey">Alfred Street · Sydney</small></div></div>
+<div class="row"><nav>
+<button class="on"><svg viewBox="0 0 24 24"><path d="M3 9V4H8M16 4H21V9M3 15V20H8M16 20H21V15"/><circle cx="12" cy="12" r="3"/></svg>跟拍</button>
+<button><svg viewBox="0 0 24 24"><path d="M3 21V3H10V21M10 9H20V21M6.5 7V8M6.5 12V13M14 13H16M14 17H16M2 21H22"/></svg>街角</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 9 12 3 22 9 12 15ZM2 14 12 20 22 14"/></svg>航拍</button>
+<button><svg viewBox="0 0 24 24"><path d="M3 20 8 4H16L21 20ZM12 6V9M12 13V17"/></svg>前窗</button>
+<button title="返回 Circular Quay 查看海港"><svg viewBox="0 0 24 24"><path d="M2 15h20M3 15Q12 -3 21 15M6 10v5m6-10v10m6-5v5M2 19q2 2 5 0t5 0 5 0 5 0"/></svg>海港</button></nav>
+<button class="round" id="openShops" title="沿街店招 B" aria-label="沿街店招"><svg viewBox="0 0 24 24"><path d="M4 11v10h16V11M3 9l2-6h14l2 6M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0M9 9l1-6m5 6-1-6M9 21v-6h6v6"/></svg></button>
+<button class="round" id="mapButton" title="线路平面图 M" aria-label="线路地图" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5L9 3L15 5L21 3V19L15 21L9 19L2 21ZM9 3V19M15 5V21"/></svg></button>
+<button class="round" id="weatherButton" title="天气与昼夜" aria-label="天气与昼夜" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.7"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.1 2.1M18 18l2 2M4 20l2.1-2.1M18 6l2-2"/></svg></button>
+<button class="round" id="info"  title="地图、精度与操作说明" aria-label="渲染说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11V16M12 7.5V7"/></svg></button>
+</div></header>
+<section hidden id="climate"><div><b id="clockRead"></b><button id="weatherClose" aria-label="关闭天气面板">×</button></div>
+<div id="weatherOptions"><button data-sky="auto" aria-pressed="true">随机</button><button data-sky="0">晴朗</button><button data-sky="1">多云</button><button data-sky="2">阵雨</button></div>
+<input id="hourSlider" type="range" min="0" max="23.99" step=".01" value="14.5" aria-label="模拟时间">
+<div><button data-hour="7">清晨</button><button data-hour="13">午后</button><button data-hour="18.5">日落</button><button data-hour="22">夜晚</button></div>
+<button id="cycle" aria-pressed="true">自动流转 ✓</button></section>
+<div id="bayViews"  hidden><button class="active">环形码头</button><button>悉尼歌剧院</button><button>海港大桥</button><button>轻轨站</button></div>
+<canvas id="plan" width="424" height="780" aria-label="北向地图，红色 L2 南行，蓝色 L2 北行" title="收起地图" hidden></canvas>
+<div id="hint">左上切换线路　·　点击站名直达　·　B 沿街店招　·　S 开启声音</div>
+<div id="caption" role="status" hidden></div>
+<footer>
+<button id="pause" aria-label="暂停"></button>
+<div id="meter"><strong id="speed">20</strong><span>km/h</span></div>
+<div class="route"><div class="names"></div><div class="bar"><input aria-label="行车进度" type="range" id="seek" min="0" max="10000" value="0"></div></div>
+<button id="sound" aria-label="开启声音" title="开启环境声与广播 S" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path class="audible" d="M16 8Q20 12 16 16M19 5Q25 12 19 19"/><path class="silent" d="M17 10L22 15M22 10L17 15"/></svg></button>
+<button id="rate" title="播放倍速">1×</button>
+<button id="reset" aria-label="重播" title="重新行驶"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg></button>
+<button id="hide" aria-label="隐藏控件" title="纯画面 H"><svg viewBox="0 0 24 24"><path d="M8 4H4V8M16 4H20V8M20 16V20H16M8 20H4V16"/></svg></button>
+</footer>
+<div class="credits"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a><span>SYDNEY LIGHT RAIL　 /　 <span id="routeCredit">L2 RANDWICK</span>　 ·　 行车模拟</span></div>
+<button class="round" id="reveal" aria-label="显示控件"><svg viewBox="0 0 24 24"><path d="M4 8H8V4M16 4V8H20M16 20V16H20M4 16H8V20"/></svg></button>
+<dialog id="directory" aria-labelledby="shopHeading"><button id="closeShops" aria-label="关闭店招列表">×</button>
+<h2 id="shopHeading">沿街店招<span id="shopCount"></span></h2>
+<p>点店名看门面，按播放继续乘车。右侧链接可查来源。街景标注拍摄年月，Google 地图打开时可能显示其他年份。店招位置为估算，店铺可能已更替。</p>
+<input type="search" id="shopQuery" placeholder="搜索店名、车站或「街景」" aria-label="搜索店名、车站或街景" autocomplete="off">
+<div id="shopResults"></div><p id="noResults" hidden>没有匹配的店招，试试站名。</p>
+</dialog>
+<dialog id="notes"><button id="close" aria-label="关闭">×</button><h2>Sydney Light Rail</h2><p>基于 OpenStreetMap 重建，站位、建筑及运营场景为模拟。地图数据 © OpenStreetMap contributors · ODbL 1.0。</p><div hidden id="localCalibration"><p><button id="toggleStops" style="color:#12685c;background:#e1f3ed;border:0;padding:9px;border-radius:8px;cursor:pointer"></button> <a id="surveyLink">下载本地校核表</a></p></div><p>L1 从 Central Grand Concourse 经 Darling Harbour 和内西区开往 Dulwich Hill。进入 L1 后按 5 查看达令港。太阳按钮可调节随机天气和模拟时间，自动模式每 16 分钟循环一天。L1 为单组列车，L2 与 L3 为两组联结。</p><p>左上角切换线路。L1 与其他线路在 Central 切换。L2 / L3 共线段保留当前位置，分岔后切换会回到 Moore Park。L3 经 ES Marks、Kensington、UNSW Anzac Parade、Kingsford 到 Juniors Kingsford。</p>
+<p>悉尼轻轨 L2 南行。由 Circular Quay 经 Bridge Street、Wynyard、QVB、Town Hall、Chinatown、Haymarket、Central Chalmers Street、Surry Hills、Moore Park、Royal Randwick、Wansey Road、UNSW High Street 到 Randwick。对向为同线北行列车，车速、发车间隔和停站时间为模拟设定。</p>
+<p>点击任一站名回看进站。拖动旋转，滚轮或双指缩放。1–4 切换机位，5 回到海港看歌剧院与大桥，空格暂停，B 查看沿街店招，M 打开地图，H 隐藏控件。</p>
+<p>点扬声器或按 S 开启环境声和英文报站。语音由 Kokoro 合成，环境声、行车声和提示音由浏览器生成。倍速不改变播报音调。</p>
+<p>L3 南行约 8.51 公里。L2 模拟全程约 8.45 公里，时长约 21 分钟。轨道和建筑基于 OpenStreetMap 的局部平面投影。L2 / L3 车组长 67 m，轨距 1,435 mm。按车体净空修整站台内缘。Central 以南店名来自 OSM，位置按邻近立面估算，未逐店核验。高程与立面为近似重建。</p>
+<p>新增街景参考　<a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-33.861516%2C151.209918&amp;heading=350&amp;pitch=3&amp;fov=105" target="_blank">环形码头高架</a>　<a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-33.880656%2C151.204946&amp;heading=252&amp;pitch=3&amp;fov=105" target="_blank">Haymarket</a>　<a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-33.882017%2C151.206492&amp;heading=119&amp;pitch=3&amp;fov=105" target="_blank">Eddy Avenue 拱廊</a>　<a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-33.883685%2C151.208048&amp;heading=205&amp;pitch=3&amp;fov=105" target="_blank">Central</a></p>
+<p><a href="https://www.openstreetmap.org/way/700774593" target="_blank">OSM 轨道</a>　<a href="https://transportnsw.info/sydney-lightrail-network-map" target="_blank">NSW 线路图</a>　<a href="https://commons.wikimedia.org/wiki/Category:Randwick_Line" target="_blank">街景照片</a>　<a id="geo" download="Sydney-L2-L3-OSM.json">地图数据</a></p>
+</dialog>
+<script>window.onerror=(e,f,l)=>{document.getElementById('loading').textContent=String(e)+' · '+l}</script>
+<script>/*LIB*/</script><script>
+(()=>{
+const map=/*GEO*/;
+/*APP*/
+})();
+</script></body></html>
